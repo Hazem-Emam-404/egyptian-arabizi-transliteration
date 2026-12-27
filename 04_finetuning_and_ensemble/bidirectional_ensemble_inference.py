@@ -34,9 +34,9 @@ _DIR = Path(__file__).resolve().parent
 _REPO = _DIR.parent
 for _p in (
     _DIR,
-    _REPO / "shared",
-    _REPO / "stage4_base_models" / "model2_transformer_large",
-    _REPO / "stage4_base_models" / "model3_conformer_seq2seq",
+    _REPO / "src",
+    _REPO / "03_base_models" / "model2_transformer_large",
+    _REPO / "03_base_models" / "model3_conformer_seq2seq",
 ):
     if _p.exists() and str(_p) not in sys.path:
         sys.path.insert(0, str(_p))

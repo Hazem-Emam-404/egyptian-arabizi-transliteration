@@ -20,7 +20,7 @@ venv/
 checkpoints/
 cache/
 .submission_shards/
-stage6_demo/models/
+05_demo/models/
 
 # OS / IDE
 .DS_Store

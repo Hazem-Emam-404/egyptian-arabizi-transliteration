@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" role="img" aria-label="CER Progression Across Feature Ablations, Base Models, and Competition Submissions">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131926"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="336" rx="14" fill="url(#cBg)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Panel Divider -->
+  <line x1="436" y1="22" x2="436" y2="318" stroke="#21262d" stroke-width="1.5"/>
+
+  <!-- LEFT PANEL: FEATURE & ARCHITECTURE PROGRESSION (DEV CER %) -->
+  <text x="24" y="34" class="t" font-size="13.5" font-weight="700" fill="#f0f6fc">Feature &amp; Base Model Ablation (Dev CER % ↓)</text>
+  <text x="24" y="51" class="m" font-size="10" fill="#8b949e">Controlled 500k ablation (top 4) -&gt; Full 4.54M on 10,860 raw dev docs</text>
+
+  <!-- Bars (scale: max 40% -> 215px, x0=168) -->
+  <!-- F1 Word: 37.30% -> 200px -->
+  <text x="160" y="88" class="m" font-size="10.5" fill="#c9d1d9" text-anchor="end">F1 Word (32k)</text>
+  <rect x="168" y="75" width="200" height="18" rx="4" fill="#f87171"/>
+  <text x="374" y="88" class="m" font-size="10.5" font-weight="700" fill="#fca5a5">37.30%</text>
+
+  <!-- F4 Char CNN: 11.48% -> 62px -->
+  <text x="160" y="122" class="m" font-size="10.5" fill="#c9d1d9" text-anchor="end">F4 Char CNN</text>
+  <rect x="168" y="109" width="62" height="18" rx="4" fill="#fbbf24"/>
+  <text x="236" y="122" class="m" font-size="10.5" fill="#fde68a">11.48%</text>
+
+  <!-- F2 Char: 11.45% -> 61px -->
+  <text x="160" y="156" class="m" font-size="10.5" fill="#c9d1d9" text-anchor="end">F2 Char (241)</text>
+  <rect x="168" y="143" width="61" height="18" rx="4" fill="#fbbf24"/>
+  <text x="235" y="156" class="m" font-size="10.5" fill="#fde68a">11.45%</text>
+
+  <!-- F3 BPE: 11.32% -> 61px -->
+  <text x="160" y="190" class="m" font-size="10.5" font-weight="700" fill="#7dd3fc" text-anchor="end">F3 BPE-16k (#1)</text>
+  <rect x="168" y="177" width="60" height="18" rx="4" fill="#38bdf8"/>
+  <text x="234" y="190" class="m" font-size="10.5" font-weight="700" fill="#7dd3fc">11.32% (5.2x faster)</text>
+
+  <line x1="24" y1="208" x2="416" y2="208" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Model 1 BiLSTM: 9.79% -> 53px -->
+  <text x="160" y="232" class="m" font-size="10.5" fill="#c9d1d9" text-anchor="end">M1 BiLSTM+Attn</text>
+  <rect x="168" y="219" width="53" height="18" rx="4" fill="#60a5fa"/>
+  <text x="227" y="232" class="m" font-size="10.5" fill="#93c5fd">9.79% (19.7M)</text>
+
+  <!-- Model 2 Transformer: 8.70% -> 47px -->
+  <text x="160" y="266" class="m" font-size="10.5" fill="#c9d1d9" text-anchor="end">M2 Transformer</text>
+  <rect x="168" y="253" width="47" height="18" rx="4" fill="#818cf8"/>
+  <text x="221" y="266" class="m" font-size="10.5" fill="#c7d2fe">8.70% (52.3M)</text>
+
+  <!-- Model 3 Conformer: 8.51% -> 46px -->
+  <text x="160" y="300" class="m" font-size="10.5" font-weight="700" fill="#6ee7b7" text-anchor="end">M3 Conformer</text>
+  <rect x="168" y="287" width="46" height="18" rx="4" fill="#34d399"/>
+  <text x="220" y="300" class="m" font-size="10.5" font-weight="700" fill="#6ee7b7">8.51% (69.7M, 29 EM)</text>
+
+  <!-- RIGHT PANEL: COMPETITION TEST CER PROGRESSION -->
+  <text x="458" y="34" class="t" font-size="13.5" font-weight="700" fill="#f0f6fc">Competition Test CER Progression (↓)</text>
+  <text x="458" y="51" class="m" font-size="10" fill="#8b949e">Public LB (30% split) -&gt; Final Official Private Test (70% split)</text>
+
+  <!-- Plot gridlines: Y range 2.45% (y=85) down to 2.05% (y=265) -> 450px per 1% -->
+  <line x1="494" y1="85"  x2="834" y2="85"  stroke="#21262d" stroke-width="1"/>
+  <text x="488" y="89"  class="m" font-size="9.5" fill="#6e7681" text-anchor="end">2.45%</text>
+  <line x1="494" y1="130" x2="834" y2="130" stroke="#21262d" stroke-width="1"/>
+  <text x="488" y="134" class="m" font-size="9.5" fill="#6e7681" text-anchor="end">2.35%</text>
+  <line x1="494" y1="175" x2="834" y2="175" stroke="#21262d" stroke-width="1"/>
+  <text x="488" y="179" class="m" font-size="9.5" fill="#6e7681" text-anchor="end">2.25%</text>
+  <line x1="494" y1="220" x2="834" y2="220" stroke="#21262d" stroke-width="1"/>
+  <text x="488" y="224" class="m" font-size="9.5" fill="#6e7681" text-anchor="end">2.15%</text>
+  <line x1="494" y1="265" x2="834" y2="265" stroke="#21262d" stroke-width="1"/>
+  <text x="488" y="269" class="m" font-size="9.5" fill="#6e7681" text-anchor="end">2.05%</text>
+
+  <!-- Points:
+       x1=518: 2.391% -> y = 85 + (2.45 - 2.391)*450 = 111.6
+       x2=596: 2.324% -> y = 85 + (2.45 - 2.324)*450 = 141.7
+       x3=674: 2.164% -> y = 85 + (2.45 - 2.164)*450 = 213.7
+       x4=752: 2.131% -> y = 85 + (2.45 - 2.131)*450 = 228.6
+       x5=814: 2.194% (Private 70%!) -> y = 85 + (2.45 - 2.194)*450 = 200.2
+  -->
+  <!-- Public progression line -->
+  <polyline points="518,112 596,142 674,214 752,229" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dashed connector to Final Private score -->
+  <line x1="752" y1="229" x2="814" y2="200" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Point 1: Base Conformer -->
+  <circle cx="518" cy="112" r="5" fill="#38bdf8" stroke="#0d1117" stroke-width="2"/>
+  <text x="518" y="101" class="m" font-size="10" fill="#7dd3fc" text-anchor="middle">2.391%</text>
+  <text x="518" y="284" class="m" font-size="9.2" fill="#8b949e" text-anchor="middle">Base M3</text>
+
+  <!-- Point 2: Pre-FT Ensemble -->
+  <circle cx="596" cy="142" r="5" fill="#60a5fa" stroke="#0d1117" stroke-width="2"/>
+  <text x="596" y="131" class="m" font-size="10" fill="#93c5fd" text-anchor="middle">2.324%</text>
+  <text x="596" y="284" class="m" font-size="9.2" fill="#8b949e" text-anchor="middle">Pre-FT</text>
+  <text x="596" y="296" class="m" font-size="9.2" fill="#8b949e" text-anchor="middle">M3+M2</text>
+
+  <!-- Point 3: Bidir V1 -->
+  <circle cx="674" cy="214" r="5" fill="#818cf8" stroke="#0d1117" stroke-width="2"/>
+  <text x="674" y="203" class="m" font-size="10" fill="#c7d2fe" text-anchor="middle">2.164%</text>
+  <text x="674" y="284" class="m" font-size="9.2" fill="#8b949e" text-anchor="middle">Bidir V1</text>
+  <text x="674" y="296" class="m" font-size="9.2" fill="#8b949e" text-anchor="middle">(Ep2/3)</text>
+
+  <!-- Point 4: Bidir V2 Public -->
+  <circle cx="752" cy="229" r="5.5" fill="#22d3ee" stroke="#0d1117" stroke-width="2"/>
+  <text x="752" y="248" class="m" font-size="10" font-weight="700" fill="#67e8f9" text-anchor="middle">2.131%</text>
+  <text x="752" y="284" class="m" font-size="9.2" fill="#67e8f9" text-anchor="middle">Public</text>
+  <text x="752" y="296" class="m" font-size="9.2" fill="#67e8f9" text-anchor="middle">(30%)</text>
+
+  <!-- Point 5: Final Private Competition Score -->
+  <circle cx="814" cy="200" r="7" fill="#34d399" stroke="#ecfdf5" stroke-width="2"/>
+  <rect x="754" y="159" width="82" height="28" rx="6" fill="#0f2922" stroke="#34d399" stroke-width="1.2"/>
+  <text x="795" y="177" class="m" font-size="11" font-weight="700" fill="#6ee7b7" text-anchor="middle">2.194%</text>
+  <text x="814" y="284" class="m" font-size="9.2" font-weight="700" fill="#6ee7b7" text-anchor="middle">Private</text>
+  <text x="814" y="296" class="m" font-size="9.2" font-weight="700" fill="#6ee7b7" text-anchor="middle">Final</text>
+
+  <text x="458" y="322" class="m" font-size="10" fill="#6ee7b7">Strong generalization: only +0.063% gap between 30% public and 70% hidden private split</text>
+</svg>

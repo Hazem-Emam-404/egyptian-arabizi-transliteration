@@ -48,10 +48,10 @@ repo_root, models_dir, test_csv, start_i, end_i, out_json, gpu_id, beam_sz, w3, 
 
 repo = Path(repo_root)
 for sub in (
-    repo / "shared",
-    repo / "stage4_base_models" / "model2_transformer_large",
-    repo / "stage4_base_models" / "model3_conformer_seq2seq",
-    repo / "stage5_finetuning_and_ensemble",
+    repo / "src",
+    repo / "03_base_models" / "model2_transformer_large",
+    repo / "03_base_models" / "model3_conformer_seq2seq",
+    repo / "04_finetuning_and_ensemble",
 ):
     sys.path.insert(0, str(sub))
 

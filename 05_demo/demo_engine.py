@@ -17,10 +17,10 @@ _DEMO_DIR = Path(__file__).resolve().parent
 _REPO_DIR = _DEMO_DIR.parent
 
 for _rel in (
-    "shared",
-    "stage4_base_models/model2_transformer_large",
-    "stage4_base_models/model3_conformer_seq2seq",
-    "stage5_finetuning_and_ensemble",
+    "src",
+    "03_base_models/model2_transformer_large",
+    "03_base_models/model3_conformer_seq2seq",
+    "04_finetuning_and_ensemble",
 ):
     _p = _REPO_DIR / _rel
     if _p.exists() and str(_p) not in sys.path:

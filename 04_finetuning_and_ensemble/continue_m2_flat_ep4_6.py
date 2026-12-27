@@ -257,7 +257,7 @@ def main():
     WORK.mkdir(parents=True, exist_ok=True)
 
     repo_root = Path(__file__).resolve().parent.parent
-    m2_dir = repo_root / "stage4_base_models" / "model2_transformer_large"
+    m2_dir = repo_root / "03_base_models" / "model2_transformer_large"
     if str(m2_dir) not in sys.path:
         sys.path.insert(0, str(m2_dir))
     from transformer_large_model import PAD_ID, DeepTransformerSeq2Seq
