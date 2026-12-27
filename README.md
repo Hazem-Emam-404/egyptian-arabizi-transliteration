@@ -2,12 +2,11 @@
 
 # Egyptian Arabizi to Egyptian Arabic Transliteration
 
-**From-scratch bidirectional neural sequence-to-sequence pipeline built on 542,947 documents — zero external data, zero pretrained weights.**
+**From-scratch neural sequence-to-sequence pipeline trained on 542,947 documents — zero external data, zero pretrained weights.**
 
-[![Final Private CER](https://img.shields.io/badge/Private_Competition_CER-0.02194_(2.19%25)-10b981?style=for-the-badge)](./assets/cer_progression.svg)
-[![Public LB CER](https://img.shields.io/badge/Public_LB_CER-0.02131-38bdf8?style=for-the-badge)](./assets/cer_progression.svg)
-[![PyTorch](https://img.shields.io/badge/PyTorch-From_Scratch-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Data](https://img.shields.io/badge/Dataset-542k_Docs_(Zero_External)-6366f1?style=for-the-badge)](#)
+[![Final Competition CER](https://img.shields.io/badge/Final_Competition_CER-0.02194_(2.19%25)-2E7D5B?style=for-the-badge)](./assets/cer_progression.png)
+[![PyTorch](https://img.shields.io/badge/PyTorch-From_Scratch-1F3A5F?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Dataset](https://img.shields.io/badge/Dataset-542k_Docs_(Zero_External)-4A7FB5?style=for-the-badge)](#)
 
 </div>
 
@@ -15,14 +14,14 @@
 
 Egyptian Arabic speakers routinely write online in **Arabizi (Franco-Arabic)** — mixing Latin letters, sound numerals (`2`, `3`, `5`, `6`, `7`, `9`, `3'`, `7'`), inconsistent spelling (`7abibi / 7abiby / habibi`), and English code-switching.
 
-Built for a competitive NLP benchmark under a strict **no-external-data, no-pretrained-model** constraint, this project takes raw noisy documents all the way from EDA and controlled feature ablations to a **191.75M-parameter 2-stage bidirectional ensemble** (Macaron Conformer + Deep Pre-LN Transformer + Right-to-Left Conformer Reranker), achieving a **final private competition CER of `0.02194`** (`0.02131` public LB, only `+0.00063` generalization gap).
+Built for a competitive NLP benchmark under a strict **no-external-data, no-pretrained-model** constraint, this project goes end-to-end from raw data auditing and controlled feature ablations to a **191.75M-parameter 2-stage bidirectional ensemble** (Macaron Conformer + Deep Pre-LN Transformer + Right-to-Left Conformer Reranker), achieving a **final official competition CER of `0.02194` (2.194%)**.
 
 ---
 
-## ⚡ Live Pipeline Showcase
+## ⚡ Live Demo Showcase
 
 <div align="center">
-  <img src="assets/demo_showcase.svg" alt="Animated Egyptian Arabizi to Egyptian Arabic Transliteration Demo" width="100%"/>
+  <img src="assets/demo_animation.gif" alt="Animated Egyptian Arabizi to Egyptian Arabic Demo" width="100%"/>
 </div>
 
 <br/>
@@ -69,7 +68,7 @@ Built for a competitive NLP benchmark under a strict **no-external-data, no-pret
 ## 🏗️ System Architecture
 
 <div align="center">
-  <img src="assets/architecture_pipeline.svg" alt="2-Stage Bidirectional Ensemble Architecture" width="100%"/>
+  <img src="assets/architecture.png" alt="Two-Stage Bidirectional Transliteration Pipeline" width="100%"/>
 </div>
 
 - **Stage 1 (L2R Synchronized Beam Search):** Combines **Model 3 (6L/6L Macaron Conformer with pad-masked `k=7` depthwise conv + GLU, `69.7M`)** and **Model 2 (6L/6L Deep Pre-LN Transformer, `52.3M`)** at the token log-probability level (`0.58 log P3 + 0.42 log P2`) over a shared 16k SentencePiece BPE vocabulary with KV-caching.
@@ -77,23 +76,23 @@ Built for a competitive NLP benchmark under a strict **no-external-data, no-pret
 
 ---
 
-## 📊 Experimental Progression
+## 📊 Experimental Results
 
 <div align="center">
-  <img src="assets/cer_progression.svg" alt="CER Progression Across Ablations and Competition Leaderboard" width="100%"/>
+  <img src="assets/cer_progression.png" alt="Feature Ablation, Base Models, and Final Competition CER Progression" width="100%"/>
 </div>
 
-### Competition Track (Clean Dev200 & Official Leaderboard)
+### Progression from Base Models to Final Competition System
 
-| Iteration | Decoding / Chunk | Clean Dev200 CER ↓ | Public LB (30%) ↓ | Private Final (70%) ↓ |
-|---|---|---:|---:|---:|
-| Model 2 Base (Pre-FT Transformer) | Beam 4 / `c=900` | 2.8499% | — | — |
-| Model 3 Base (Pre-FT Conformer) | Beam 4 / `c=900` | 2.7039% | 0.02391 | — |
-| Base L2R Ensemble (`0.60 M3 + 0.40 M2`) | Beam 4 / `c=900` | 2.6547% | 0.02324 | — |
-| Model 3 Flat-FT Ep 2 (single model) | Beam 4 / `c=900` | 2.5871% | — | — |
-| Flat-FT L2R Ensemble (`M3_Ep2 + M2_Ep3`) | Beam 8 / `c=900` | 2.5435% | — | — |
-| Bidirectional V1 (`M3_Ep2 + M2_Ep3 + 0.08 R2L`) | Beam 8 / `c=900` | 2.5189% | 0.02164 | — |
-| **Final Bidirectional (`0.58 M3_Ep5 + 0.42 M2_Ep6 + 0.08 R2L`)** | **Beam 4 / `c=900`** | — | **0.02131** | **0.02194** |
+| Stage / System | Decoding / Chunk | Clean Dev200 CER ↓ | Final Competition CER ↓ |
+|---|---|---:|---:|
+| Model 2 Base (Pre-FT Transformer) | Beam 4 / `c=900` | 2.85% | — |
+| Model 3 Base (Pre-FT Conformer) | Beam 4 / `c=900` | 2.70% | — |
+| Base L2R Ensemble (`0.60 M3 + 0.40 M2`) | Beam 4 / `c=900` | 2.65% | — |
+| Model 3 Flat-FT Ep 2 (single model) | Beam 4 / `c=900` | 2.59% | — |
+| Flat-FT L2R Ensemble (`M3_FT + M2_FT`, `w_r2l=0`) | Beam 8 / `c=900` | 2.54% | — |
+| Bidirectional Ensemble (`M3_FT + M2_FT + 0.08 R2L`) | Beam 8 / `c=900` | 2.52% | — |
+| **Final Bidirectional Ensemble (`0.58 M3_Ep5 + 0.42 M2_Ep6 + 0.08 R2L`)** | **Beam 4 / `c=900`** | — | **0.02194 (2.194%)** |
 
 ---
 
@@ -147,8 +146,8 @@ Trained three distinct Seq2Seq families from scratch on `4.54M` pairs and evalua
 ### 5. What Didn't Work & Error Analysis
 - **Negative results kept honest:**
   - *Stage-2 Deliberation Refiner:* Trained on `320k` MC-dropout drafts, but draft-vs-test CER mismatch (`4.66%` vs `2.55%`) prevented it from beating Stage 1 (`2.559%` vs `2.547%`).
-  - *8-Beam CER-MBR:* Slightly regressed sharp calibrated beams (`2.5520%` vs `2.5189%` argmax).
-  - *Post-hoc Consensus Blending with Earlier Checkpoints:* Outvoted real later-epoch improvements in `0.02131`, pulling LB back to `0.02154`.
+  - *8-Beam CER-MBR:* Slightly regressed sharp calibrated beams (`2.552%` vs `2.519%` argmax).
+  - *Post-hoc Consensus Blending with Earlier Checkpoints:* Outvoted real later-epoch orthographic improvements from `M3_Ep5 + M2_Ep6`.
 - **Remaining ~2.2% error floor:** Dominated by inherent Arabizi orthographic ambiguities (`ي/ى`: 114x, `أ/ا`: 94x, `إ/ا`: 94x, `ه/ة`: 22x), valid Egyptian spelling variants (`في/فيه`: 52x, `عشان/علشان`: 26x, `اللي/اللى`: 10x), and rare foreign loanwords.
 
 ---
@@ -157,7 +156,7 @@ Trained three distinct Seq2Seq families from scratch on `4.54M` pairs and evalua
 
 ```text
 egyptian-arabizi-transliteration/
-├── assets/                       # Animated SVG demo, architecture diagram & CER charts
+├── assets/                       # Animated demo GIF, architecture diagram & matplotlib CER chart
 ├── src/                          # Shared text cleaning/chunking, F1-F4 tokenizers & evaluator
 ├── 01_data_and_preprocessing/    # EDA scripts, split/prep notebooks (with outputs) & cache builders
 ├── 02_feature_ablation/          # Intrinsic & extrinsic F1-F4 ablation notebooks (with outputs)
