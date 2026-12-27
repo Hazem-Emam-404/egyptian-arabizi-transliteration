@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets, binary caches & model checkpoints
+*.csv
+*.pt
+*.pth
+*.bin
+*.npy
+*.model
+*.vocab
+checkpoints/
+cache/
+.submission_shards/
+stage6_demo/models/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

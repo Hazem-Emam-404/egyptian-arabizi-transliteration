@@ -1,0 +1,119 @@
+{
+  "seed": 42,
+  "dev_ratio_target": 0.02,
+  "stratified_deciles": 10,
+  "raw_total_rows": 542947,
+  "dropped": {
+    "malformed_rows": 0,
+    "empty_franco_count": 11,
+    "empty_franco_ids": [
+      "204281",
+      "237810",
+      "239552",
+      "241525",
+      "262571",
+      "320377",
+      "422007",
+      "446387",
+      "457653",
+      "475515",
+      "521842"
+    ],
+    "empty_egyptian_count": 1,
+    "empty_egyptian_ids": [
+      "259428"
+    ],
+    "exact_duplicates_count": 14,
+    "exact_duplicate_ids": [
+      "34797",
+      "169013",
+      "209054",
+      "224266",
+      "286160",
+      "287768",
+      "393707",
+      "394472",
+      "445994",
+      "472231",
+      "483722",
+      "522960",
+      "527810",
+      "540008"
+    ],
+    "conflict_groups_count": 1,
+    "conflict_dropped_rows_count": 2,
+    "conflict_groups": [
+      [
+        {
+          "id": "162224",
+          "franco_preview": "btetb3t 3ada fe khlal 5-15 yom",
+          "egyptian_preview": "بتتبعت عادة في خلال ٥-١٥ يوم"
+        },
+        {
+          "id": "291971",
+          "franco_preview": "btetb3t 3ada fe khlal 5-15 yom",
+          "egyptian_preview": "بتتبعت عادة في خلال 5-15 يوم"
+        }
+      ]
+    ]
+  },
+  "train": {
+    "rows": 532059,
+    "unique_ids": 532059,
+    "empty_fields": 0,
+    "has_cr": 0,
+    "franco_char_mean": 2310.15,
+    "franco_char_p50": 1993,
+    "franco_char_p90": 4332,
+    "egyptian_char_mean": 1998.53,
+    "egyptian_char_p50": 1662,
+    "egyptian_char_p90": 3799,
+    "first_3_samples": [
+      {
+        "ID": "208745",
+        "Franco": "Elnaharda el khamees 5 April, John Waterman 7akeh 2aseta ghariba 3an nahr Colorado elly beygeff abl ",
+        "Egyptian": "النهارده الخميس ٥ أبريل، جون واتيرمان حكى قصة غريبة عن نهر كولورادو اللى بيجف قبل ما يوصل للبحر. وده"
+      },
+      {
+        "ID": "472923",
+        "Franco": "shayly elsa3a elly bet2ys 3dd el5tawat de. elryada lw7dha msh ht5ssak, m2al tany fe elwashn6on post ",
+        "Egyptian": "شيلي الساعة اللي بتقيس عدد الخطوات دي. الرياضة لوحدها مش هتخسسك، مقال تاني في الواشنطن بوست بيقول ال"
+      },
+      {
+        "ID": "401047",
+        "Franco": "Elsal7'fa 2alet eltag elahmar (Batagur Kachuga) heya wa7da men 25 no3' madregeen fel taqreer elgdeed",
+        "Egyptian": "السلحفاة ذات التاج الأحمر (باتاجور كاشوجا) هي واحدة من 25 نوع مدرجين في التقرير الجديد. النوع ده محد"
+      }
+    ]
+  },
+  "dev": {
+    "rows": 10860,
+    "unique_ids": 10860,
+    "empty_fields": 0,
+    "has_cr": 0,
+    "franco_char_mean": 2308.93,
+    "franco_char_p50": 1993,
+    "franco_char_p90": 4332,
+    "egyptian_char_mean": 1998.34,
+    "egyptian_char_p50": 1663,
+    "egyptian_char_p90": 3786,
+    "first_3_samples": [
+      {
+        "ID": "110335",
+        "Franco": "yalla 2azballak bit3tk btlth! 3ml samad tby3y mn gher kymawyat!\n\nezy t3ml samad 3dwy:\n\n1. 5lt kmyat ",
+        "Egyptian": "قلل الزبالة بتاعتك بثلث! اعمل سماد طبيعي من غير كيماويات!\nازاي تعمل سماد عضوي\n١. اخلط كميات متساوية "
+      },
+      {
+        "ID": "529342",
+        "Franco": "nmaazg el a3mal 3l el enternet bettwze3 3la 3 anwa3: mn shareka lmostahlek, w mn shareka lshareka, w",
+        "Egyptian": "نماذج الأعمال على الإنترنت بتتوزع على 3 أنواع: من شركة لمستهلك، ومن شركة لشركة، والنوع الجديد اللي ه"
+      },
+      {
+        "ID": "441906",
+        "Franco": "Ya g3dan, elnaharda yom tarekhy bgad! Ana lesa gay mn el-lagna el-entekhabya, w kant 7abb ashark m3a",
+        "Egyptian": "يا جدعان، النهاردة يوم تاريخي بجد! أنا لسة جاي من اللجنة الانتخابية، وكنت حابب اشارك معاكوا اللي حصل"
+      }
+    ]
+  },
+  "train_dev_id_overlap": 0
+}

@@ -1,0 +1,192 @@
+{
+  "fit_rows_from_train_1024": 1000000,
+  "eval_split": "dev_mini.csv (1,000 unseen full docs)",
+  "eval_fr_chunks": 10909,
+  "eval_eg_lines": 11154,
+  "elapsed_sec": 12.59,
+  "intrinsic_comparison": [
+    {
+      "feature_name": "F1_Word_32k",
+      "src_vocab_size": 32000,
+      "tgt_vocab_size": 32000,
+      "encoder_emb_params_d256": 8192000,
+      "dev_src_oov_pct": 18.588,
+      "dev_tgt_oov_pct": 12.153,
+      "roundtrip_cer_floor_pct": 15.6581,
+      "roundtrip_exact_line_pct": 15.01,
+      "src_len_mean": 41.4,
+      "src_len_p50": 33,
+      "src_len_p95": 115.0,
+      "tgt_len_mean": 33.1,
+      "tgt_len_p50": 26.0,
+      "tgt_len_p95": 87.0
+    },
+    {
+      "feature_name": "F2_Char_Cased",
+      "src_vocab_size": 241,
+      "tgt_vocab_size": 241,
+      "encoder_emb_params_d256": 61696,
+      "dev_src_oov_pct": 0.0024,
+      "dev_tgt_oov_pct": 0.0036,
+      "roundtrip_cer_floor_pct": 0.0036,
+      "roundtrip_exact_line_pct": 99.76,
+      "src_len_mean": 207.2,
+      "src_len_p50": 167,
+      "src_len_p95": 571.0,
+      "tgt_len_mean": 174.9,
+      "tgt_len_p50": 136.0,
+      "tgt_len_p95": 469.0
+    },
+    {
+      "feature_name": "F3_Subword_BPE_16k",
+      "src_vocab_size": 16000,
+      "tgt_vocab_size": 16000,
+      "encoder_emb_params_d256": 4096000,
+      "dev_src_oov_pct": 0.0,
+      "dev_tgt_oov_pct": 0.0,
+      "roundtrip_cer_floor_pct": 0.0,
+      "roundtrip_exact_line_pct": 100.0,
+      "src_len_mean": 72.8,
+      "src_len_p50": 58,
+      "src_len_p95": 202.0,
+      "tgt_len_mean": 48.4,
+      "tgt_len_p50": 38.0,
+      "tgt_len_p95": 129.0
+    },
+    {
+      "feature_name": "F4_CharNGram_CNN_k1234",
+      "src_vocab_size": 241,
+      "tgt_vocab_size": 241,
+      "encoder_emb_params_d256": 292096,
+      "dev_src_oov_pct": 0.0024,
+      "dev_tgt_oov_pct": 0.0036,
+      "roundtrip_cer_floor_pct": 0.0036,
+      "roundtrip_exact_line_pct": 99.76,
+      "src_len_mean": 207.2,
+      "src_len_p50": 167,
+      "src_len_p95": 571.0,
+      "tgt_len_mean": 174.9,
+      "tgt_len_p50": 136.0,
+      "tgt_len_p95": 469.0,
+      "dev_char_bigram_cov_pct": 99.843,
+      "dev_char_trigram_cov_pct": 98.348
+    }
+  ],
+  "tokenization_demos": [
+    {
+      "input": "ana 3ayz aroo7 el gam3a",
+      "F1_word_tokens": [
+        "ana",
+        "3ayz",
+        "aroo7",
+        "el",
+        "gam3a"
+      ],
+      "F1_word_oov_tokens": [
+        "aroo7"
+      ],
+      "F2_F4_char_len": 23,
+      "F3_bpe_pieces": [
+        "▁ana",
+        "▁3",
+        "ayz",
+        "▁ar",
+        "oo",
+        "7",
+        "▁el",
+        "▁gam",
+        "3",
+        "a"
+      ],
+      "F3_bpe_len": 10
+    },
+    {
+      "input": "enta bt7b elسكرين lw7doh wla m3ah 7aga tanya?",
+      "F1_word_tokens": [
+        "enta",
+        "bt7b",
+        "elسكرين",
+        "lw7doh",
+        "wla",
+        "m3ah",
+        "7aga",
+        "tanya",
+        "?"
+      ],
+      "F1_word_oov_tokens": [
+        "elسكرين"
+      ],
+      "F2_F4_char_len": 45,
+      "F3_bpe_pieces": [
+        "▁enta",
+        "▁bt",
+        "7",
+        "b",
+        "▁el",
+        "سكر",
+        "ين",
+        "▁lw",
+        "7",
+        "doh",
+        "▁wla",
+        "▁m",
+        "3",
+        "ah",
+        "▁7",
+        "aga",
+        "▁tanya",
+        "?"
+      ],
+      "F3_bpe_len": 18
+    },
+    {
+      "input": "daGht el gawwa bysawee 10 meter (GMT +2:00) w DNA",
+      "F1_word_tokens": [
+        "daght",
+        "el",
+        "gawwa",
+        "bysawee",
+        "10",
+        "meter",
+        "(",
+        "gmt",
+        "+",
+        "2",
+        ":",
+        "00",
+        ")",
+        "w",
+        "dna"
+      ],
+      "F1_word_oov_tokens": [
+        "bysawee",
+        "gmt"
+      ],
+      "F2_F4_char_len": 49,
+      "F3_bpe_pieces": [
+        "▁da",
+        "G",
+        "ht",
+        "▁el",
+        "▁gaw",
+        "wa",
+        "▁bys",
+        "aw",
+        "ee",
+        "▁10",
+        "▁meter",
+        "▁(",
+        "G",
+        "M",
+        "T",
+        "▁+",
+        "2:",
+        "00",
+        ")",
+        "▁w",
+        "▁DNA"
+      ],
+      "F3_bpe_len": 21
+    }
+  ]
+}

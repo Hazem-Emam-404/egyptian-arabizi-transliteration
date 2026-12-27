@@ -1,0 +1,141 @@
+Scanned 500,000 lines from /content/splits/train_ablation_500k.csv in 26.5s
+
+=== QUANTITATIVE CASING SUMMARY (500,000 TRAINING LINES) ===
+  Lines with ANY uppercase letter       : 292,411 (58.48%)
+  Capitalized words ([A-Z][a-z]+)       : 835,321
+  Lines with ALL-CAPS acronym ([A-Z]2-6): 25,345 (5.07%)
+    -> Total acronym occurrences        : 38,390
+    -> Kept VERBATIM in Egyptian output : 30,251 (78.80%)
+  Lines with mid-word upper ([a-z][A-Z]): 8,513 (1.70%)
+    -> Total mid-word upper tokens      : 13,942
+
+=== RECORDS WITH 'DNA' (5 shown) ===
+  [ID 28131_L3]
+    FR: Bema en mekanezma mosahama el omahat fe el microbiome betaa3 3eyalhom ashal fe fahmaha, momken tefham ennak tetasa2al 3an mekanizma rabt nezam el aba2' el ghizayee bel microbiome betaa3 3eyalhom. De el DNA, 3agab el teby3a elly bey5ally etneen men el bashar ye
+    EG: بينما آلية مساهمة الأمهات في الميكروبيوم بتاع عيالهم أسهل في فهمها، ممكن تفهم انك تتساءل عن آلية ربط نظام الآباء الغذائي بالميكروبيوم بتاع عيالهم. دي الدي إن إيه، عجب الطبيعة اللي بيخلي اتنين من البشر يقدروا يخلقوا واحد تاني. النظام الغذائي السيء ممكن يأثر سلب
+  [ID 171160_L8]
+    FR: Msh wad7 kman en RNA hi 7'ala el-ghobar el-s7'ry el-wa7ed 3al-tary2 el-7aya. el-tkonz 3al RNA bygy gza2an mn mafhoom "3alam RNA", 3alm kemyawy saba2 kant jzy2at RNA bettkarar zaty w-bet7fiz abl ma ttbdl be-3alam DNA w-RNA w-el-proteen el-7adith. lkn msh kol el
+    EG: مش واضح كمان ان RNA هي فعلاً الغبار السحري الوحيد على طريق الحياة. التركيز الشائع على صنع RNA بيجي جزئياً من مفهوم "عالم RNA"، عالم كيميائي سابق كانت جزيئات RNA بتتكرر ذاتياً وتحفز قبل ما تتبدل بعالم DNA وRNA والبروتين الحديث. لكن مش كل الناس متفقة ان ده بيشتغ
+  [ID 303466_L3]
+    FR: bs lesa bet2dar testakhraj el DNA?
+    EG: بس لسه بتقدر تستخرج الدنا؟
+  [ID 188514_L4]
+    FR: Matejaž Gregorič gal eno fe 25 shabka, la2a DNA mn 50 3a2ela mn elhayawanat, mn eldoodan el5aytia l7ad elfarashat wel3ath welnahl wel5anafes welthobab. W gal: "ghana2 elme3loomat fage2ona gedan."
+    EG: ماتيجاز جريجوريتش قال إنه في 25 شبكة، لاقى DNA من 50 عائلة من الحيوانات، من الديدان الخيطية لحد الفراشات والعث والنحل والخنافس والذباب. وقال: "غنى المعلومات فاجئنا جداً."
+  [ID 226067_L2]
+    FR: Akter men mo3'arad DNA
+    EG: أكتر من مجرد DNA
+
+=== RECORDS WITH 'GMT' (5 shown) ===
+  [ID 113569_L1]
+    FR: e7na benwfer da3m 24 sa3a fel yom 3an teery2 el email, w 3an teery2 el telephon men 10 sabahan l 6 masha2n (GMT +2:00)
+    EG: احنا بنوفر دعم ٢٤ ساعة في اليوم عن طريق الإيميل، وعن طريق التليفون من ١٠ صباحًا ل ٦ مساءً (GMT +2:00)
+  [ID 471369_L2]
+    FR: Re7la le 2alb nizamna el-shamsy: entala2et Aditya-L1 fe re7ltha el-mothla men mon5at el-ettela2 fe Sriharikota, we 2a3let fe el-sa3a 11:50 bel-wa2t el-Hendy (06:20 GMT). Welly hatsefer 3ala mador arba3a shohor, masafa mowazza 1.5 malyoon kilometer, elly byewaf
+    EG: رحلة إلى قلب نظامنا الشمسي: انطلقت أديتيا-إل1 في رحلتها المذهلة من منصة الإطلاق في سريهاريكوتا، حيث أقلعت في الساعة 11:50 بتوقيت الهند (06:20 بتوقيت جرينتش). وعلى مدار أربعة أشهر، ستسافر مسافة مذهلة تبلغ 1.5 مليون كيلومتر، وهو ما يعادل 1% فقط من المسافة بين ال
+  [ID 454827_L0]
+    FR: fe amthela el-GMT elly fatet, est5adamna amr wa7ed 3ashan n3mel kora ardeya baseta w n3mel khareeta 3aleehy ta3leeqat. fe el-mathal dah hn3mel khareeta asaseya w ba3deen hnest5dem khasya el-overlay fe el-GMT 3ashan narsem mawqe3 el-barakeen fe el-3alam kolo.
+    EG: في أمثلة الـ GMT اللي فاتت، استخدمنا أمر واحد عشان نعمل كرة أرضية بسيطة ونعمل خريطة عليها تعليقات. في المثال ده هنعمل خريطة أساسية وبعدين هنستخدم خاصية الـ overlay في الـ GMT عشان نرسم موقع البراكين في العالم كله.
+  [ID 390285_L15]
+    FR: b2est5dam el-2er2adat de, te2der be-suhola t3mel ramouzak el-5asa. el-ramouz elly be-2ktar mn lon momken te3mel 3an 7'et 3ml akter mn 3onsor ll-ramz. msalan, 3shan n3mel dokhan asfar 5arej mn barka2en 7amra, hne3mel ramzein: wa7ed bs ll-kon w el-kaldera w el-t
+    EG: باستخدام الإرشادات دي، تقدر بسهولة تعمل رموزك الخاصة. الرموز اللي بأكتر من لون ممكن تتعمل عن طريق عمل أكتر من عنصر للرمز. مثلاً، عشان نعمل دخان أصفر خارج من براكين حمراء، هنعمل رمزين: واحد بس للكون والكالدرا والتاني للفقاعات. دول هيرسموا ورا بعض بالألوان المطل
+  [ID 32734_L2]
+    FR: Feekman ekhtelaafat fe beladan tanya lazzem nakhed balna menha. Zayy fe Britain, sa3et el sayef el britania aw BST betkoon men akher yom 7ad fe Mars le akher yom 7ad fe October. Sa3et el sayef el britania betzoood sa3a 3ala ta2eet Greenwich aw GMT. Esm tany mo
+    EG: فيه كمان اختلافات في بلدان تانية لازم ناخد بالنا منها. زي في بريطانيا، ساعة الصيف البريطانية أو BST بتكون من آخر يوم أحد في مارس لآخر يوم أحد في أكتوبر. ساعة الصيف البريطانية بتزود ساعة على توقيت جرينتش أو GMT. اسم تاني ممكن تقابله لتوقيت جرينتش هو التوقيت الع
+
+=== RECORDS WITH 'PDR' (1 shown) ===
+  [ID 253167_L12]
+    FR: PDR khtyer gedan, w momken yesra2 nazarak el markazy w el ganeby kaman.
+    EG: PDR خطير جدا، وممكن يسرق نظرك المركزي والجانبي كمان.
+
+=== RECORDS WITH 'daGht' / 'tafreeG' / '*Ght*' / '*eeG*' (8 shown) ===
+  [ID 306183_L5]
+    FR: - Ghtas 2awlempi fe el-markaz el-awal 3amal 7araka mithalya fe el-qafz fe el-maya men erta33 3ali, bas d5ol el-maya men ghier ma ya3mel resha maya. 5ad eh?
+    EG: - غطاس أوليمبي في المركز الأول عمل حركة مثالية في القفز في الماء من ارتفاع عالي، بس دخل المية من غير ما يعمل رشة مية. أخد إيه؟
+  [ID 225823_L2]
+    FR: Qabl ma te7ot el-mofrom el-balasteek, af7'6 el-as7'7ra 3al-2'al marra wa7da fe el-osboo3 we azil kol el-7asha2esh elly betzahr. Bmagrad wodo3 el-mofrom, haykoon 3andak so3oba fe el-ta3amol ma3 el-7asha2esh elly bettl3 tahtoh. Madd el-balasteek (1.5 melli [0.03
+    EG: قبل ما تحط المفروم البلاستيك، افحص الأسرة على الأقل مرة واحدة في الأسبوع وازيل كل الحشائش اللي بتظهر. بمجرد وضع المفروم، هيكون عندك صعوبة في التعامل مع الحشائش اللي بتطلع تحته. مدد البلاستيك (1.5 مللي [0.038 مم] بلاستيك موصى بيه) طولياً على السرير وثبته على جو
+  [ID 434117_L13]
+    FR: Elkhtwa elthaletha: no2t shwaya sogh goh elqashra - 3ady lw wa23 shwaya brah kman! Ast5dm farsha elrsm 3shan tws3 esogh fe kl goh elqashra. Ghty elsa7' eldakhly koloh besogh ll7'6oof w shmlohom. Ast5dm sogh aktr lw m7tag.
+    EG: الخطوة الثالثة: نقط شوية صمغ جوه القشرة - عادي لو وقع شوية بره كمان! استخدم فرشاة الرسم عشان توزع الصمغ في كل جوه القشرة. غطي السطح الداخلي كله بالصمغ لحد الحواف وشملهم. استخدم صمغ أكتر لو محتاج.
+  [ID 536774_L33]
+    FR: Lema benDa5et 3ala el3alam el'akhdar, benet7'am fe wahda elbozer 3an Tary2 tSheeGlha bekod sawt ta7t elcode.
+    EG: لما نضغط على العلم الأخضر، بنتحكم في وحدة البوزر عن طريق تشغيلها بكود صوت تحت الكود.
+  [ID 542455_L6]
+    FR: Emta eldaGht mofeed? Mo7'baran kent me7tag a7faz sajal tedkeel le byanaat 7 ayam (7awaly 70000 sajal) elly get 3an tareeq Mq Series. Elbyanaat get 3ala shakl salasela tawela, 10800 bait. Dah tool ghayr madghoot akter men 700 mega. Elbyanaat kant feha masahat k
+    EG: امتى الضغط مفيد؟ مؤخرا كنت محتاج احفظ سجل تدقيق لبيانات 7 أيام (حوالي 70000 سجل) اللي جت عن طريق إم كيو سيريز. البيانات جت على شكل سلسلة طويلة، 10800 بايت. ده طول غير مضغوط أكتر من 700 ميجا. البيانات كانت فيها مساحات كتير و أصفار، و كانت مرشح مثالي للضغط. عن ط
+  [ID 165793_L0]
+    FR: Qod eh eldaGht elnafsi modar le7ayatenna elyawmia?
+    EG: قد ايه الضغط النفسي مضر لحياتنا اليومية؟
+  [ID 272409_L17]
+    FR: Haa2a2' 3an eldaGht el3aali 9: elnas elmot'athra
+    EG: حقائق عن الضغط العالي 9: الناس المتأثرة
+  [ID 512503_L25]
+    FR: sawa2 kan sabab eltannen howa eldaGht el3asabi aw tawtor el3adlal aw elmarad aw el aswat el3alya, fahow mesh 7aga tategahalha. elafdal ennak ta3mel fahes lel2oDhan 3and mot5ases sam3 be shakel montazem. law shakak en eltannen fe 2oDhanak leh sabab teby 5ateer,
+    EG: سواء كان سبب الطنين هو الضغط العصبي أو توتر العضلات أو المرض أو الأصوات العالية، فهو مش حاجة تتجاهلها. الأفضل إنك تعمل فحص لأذنك عند متخصص سمع بشكل منتظم. لو شاكك إن الطنين في أذنك ليه سبب طبي خطير، يبقى اعمل فحص عشان تطمن.
+
+=== GENERAL MID-WORD UPPERCASE EXAMPLES ([a-z][A-Z]) (10 shown) ===
+  [ID 441294_L6 | match=['elFattah', 'elSisi']]
+    FR: - Awy sa7, w dah bythbt en elsn3ah elwatanya beta3tna btet2dem w bt7a22 nj7'at kbyra, w dah kolo bfdl d3m elra2ees Abd elFattah elSisi w el7okoma elmasreya.
+    EG: - أيوة صحيح، وده بيثبت إن الصناعة الوطنية بتاعتنا بتتقدم وبتحقق نجاحات كبيرة، وده كله بفضل دعم الرئيس عبد الفتاح السيسي والحكومة المصرية.
+  [ID 52158_L0 | match=['btetSRB', 'elmasHOoba']]
+    FR: kellyg sa7bet 7waly 28 mlyon 3lba 7boob ba3d aktshaaf en mada kymeya 5ara momken tkon btetSRB fe eltagleef. el7boob elmasHOoba tshmel apple jacks, corn pops, fruit loops, w honey smacks, klha wgd enha 3nd ft7 el3lba bykon lyha ta3m w ray7a 3'areeba.
+    EG: كيليغ سحبت حوالي 28 مليون علبة حبوب بعد اكتشاف إن مادة كيميائية ضارة محتملة في التغليف ممكن تكون بتتسرب في بعض المنتجات. الحبوب المسحوبة تشمل آبل جاكس، كورن بوبس، فرووت لوبس، وهوني سميكس، كلها وجد إنها عند فتح العلب بيكون ليها طعم ورائحة غريبة.
+  [ID 55540_L1 | match=["elNa'vi"]]
+    FR: Kan sakaneen Pandora fi film el5ayal el3elmy elmel7amy "Avatar" le James Cameron gam3a momayza. Hom 3'olam zoro2 y3eeshona btenaghm ma3 eltab3a, w by36o mowatneen el2ard rakla most7a2a le2nohm 3'azoh 3alamohm w 7awlo yn7eboh throh elmadnya. Film Cameron, elly 
+    EG: كان سكان باندورا في فيلم الخيال العلمي الملحمي "أفاتار" لجيمس كاميرون مجموعة مميزة. إنهم عمالقة ذوي بشرة زرقاء يعيشون في تناغم مع الطبيعة، وهم يعطون مواطني الأرض ركلة مستحقة لغزوهم عالمهم ومحاولتهم نهب ثروتهم المعدنية. فيلم كاميرون، الذي حقق أكثر من 2 مليار دو
+  [ID 50515_L2 | match=['elMenia']]
+    FR: Elmar7ala el2ola men elmochar3 bedat sana 2016 fe talat mo7afzat, w befadl rabena, nag7oo fe t7seen beyoot 1007 osra fe Beni Sweif w Sohag w elMenia. W ba3deen bed'oo elmar7ala eltanya sana 2018 fe 8 mo7afzat tanya fel sa3eed.
+    EG: المرحلة الأولى من المشروع بدأت سنة 2016 في تلات محافظات، وبفضل ربنا، نجحوا في تحسين بيوت 1007 أسرة في بني سويف وسوهاج والمنيا. وبعدين بدأوا المرحلة التانية سنة 2018 في 8 محافظات تانية في صعيد مصر.
+  [ID 475416_L3 | match=['elYaman']]
+    FR: - Bas mesh fe kol eldawel, sam3et en fe dawel zy elYaman w Syria w Libya w Afreeta elwosta mesh hay3amlo tasweet besabab elawda3 elamnya.
+    EG: - بس مش في كل الدول، سمعت إن في دول زي اليمن وسوريا وليبيا وأفريقيا الوسطى مش هيعملوا تصويت بسبب الأوضاع الأمنية.
+  [ID 211331_L1 | match=['beIN', 'beIN']]
+    FR: Awel matsh hayb2a fi kas el3arab been tunes w el emarat el sa3a 5 3ala 2anat beIN Sports HD 1. W ba3deen fi nafs elwa2t hayb2a fi matsh tani fi nafs elbatalat been sourya w mawritania 3ala 2anat beIN Sports HD 2.
+    EG: أول ماتش هيبقى في كأس العرب بين تونس والإمارات الساعة ٥ على قناة بي إن سبورتس إتش دي ١. وبعدين في نفس الوقت هيبقى في ماتش تاني في نفس البطولة بين سوريا وموريتانيا على قناة بي إن سبورتس إتش دي ٢.
+  [ID 263680_L3 | match=['3A', '3A']]
+    FR: beyt'm teslym byanat mstwa s7 elba7r mn elgamr sentenel-3A bshkl 3mly mn yom 19 2bryl 2017 fe 5'dma kwbrnykws elb7'rya. elgamr sentenel-3A, b2'afaat a2mar sn3'ya tanya (gyson-2, gyson-3, saral, krywsat2), bysahm fe bna2 mnt'gat mra2ba ywmyaa mjm3a wmqsm'a l ms
+    EG: بيتم تسليم بيانات مستوى سطح البحر من القمر سنتينل-3A بشكل عملي من يوم 19 أبريل 2017 في خدمة كوبرنيكوس البحرية. القمر سنتينل-3A، بالإضافة لأقمار صناعية تانية (جيسون-2، جيسون-3، سارال، كريوسات2)، بيساهم في بناء منتجات مراقبة يومية مجمعة ومقسمة لمستوى سطح البحر ع
+  [ID 540622_L1 | match=['elEmarat', 'elEmarat', 'elEmarat']]
+    FR: Elshe5 Khalifa kan wa7ed men aham el2a2ada felwatan el3araby, sahem fe benna2 dawlet elEmarat wnahdataha, wkan lo dawr kbeer fel3amal elensany. Tola el7okm ba3d waldo elshe5 Zayed bin Sultan Al Nahyan, mo2ases dawlet elEmarat, fel 3 november 2004. Wkan elshe5 
+    EG: الشيخ خليفة كان واحد من أهم القادة في الوطن العربي، ساهم في بناء دولة الإمارات ونهضتها، وكان له دور كبير في العمل الإنساني. تولى الحكم بعد والده الشيخ زايد بن سلطان آل نهيان، مؤسس دولة الإمارات، في 3 نوفمبر 2004. وكان الشيخ خليفة هو الرئيس التاني لدولة الإمارا
+  [ID 458135_L3 | match=['wRMarkdown']]
+    FR: et3alem 'asasyat satr el'awamer, estekshaf Terminal beta3 RStudio, nafeth el'awamer fe R wRMarkdown wanafeth skriptat R fe satr el'awamer.
+    EG: اتعلم أساسيات سطر الأوامر، استكشف Terminal بتاع RStudio، نفذ الأوامر في R وRMarkdown ونفذ سكربتات R في سطر الأوامر.
+  [ID 424106_L4 | match=['elFattah']]
+    FR: El sahafi Abd elFattah 3ali akad 3ala e7tiramoh ll2ady el Baghdady w llqada2a el Masry el 3azeem. Da shyef ysharafna kolna kmasryeen. Ana shakhsyan ba7taram el qada2a w ba7es enoh bey3mel elly 3aleh 3ashan y7a2al el 3adala, 7atta law fe ba3d el ahyan ben5talf 
+    EG: الصحفي عبد الفتاح علي أكد على احترامه للقاضي البغدادي وللقضاء المصري العظيم. ده شيء يشرفنا كلنا كمصريين. أنا شخصياً بحترم القضاء وبحس إنه بيعمل اللي عليه عشان يحقق العدالة، حتى لو في بعض الأحيان بنختلف مع أحكام معينة.
+
+=== OTHER ACRONYMS KEPT VERBATIM IN EGYPTIAN (5 shown) ===
+  [ID 208072_L7 | match=SQL]
+    FR: Anmat SQL el-modadda: tajanob mo7'oot barmaga Gawed el-bayanat
+    EG: أنماط SQL المضادة: تجنب مشاكل برمجة قواعد البيانات
+  [ID 39958_L6 | match=WWW]
+    FR: 3ashan tafaseel aktar, infographics mofeda, w link lel taqreer el kamil, ro7 WWW.TECHLEARNING.COM/MARCH16
+    EG: عشان تفاصيل اكتر، انفوجرافيكس مفيدة، ولينك للتقرير الكامل، روح WWW.TECHLEARNING.COM/MARCH16
+  [ID 39958_L6 | match=COM]
+    FR: 3ashan tafaseel aktar, infographics mofeda, w link lel taqreer el kamil, ro7 WWW.TECHLEARNING.COM/MARCH16
+    EG: عشان تفاصيل اكتر، انفوجرافيكس مفيدة، ولينك للتقرير الكامل، روح WWW.TECHLEARNING.COM/MARCH16
+  [ID 369409_L13 | match=RAM]
+    FR: - Ana: "Hat7tag el-dawayer elektroneya elly bed3am el-slots kaman. Kaman slots el-RAM di beta3et PC133 SDRAM we akid el-slots beta3tak DDR."
+    EG: - أنا: "هتحتاج الدوائر الإلكترونية اللي بتدعم السلوتس كمان. كمان سلوتس الرام دي بتاعة PC133 SDRAM وأكيد السلوتس بتاعتك DDR."
+  [ID 369409_L13 | match=SDRAM]
+    FR: - Ana: "Hat7tag el-dawayer elektroneya elly bed3am el-slots kaman. Kaman slots el-RAM di beta3et PC133 SDRAM we akid el-slots beta3tak DDR."
+    EG: - أنا: "هتحتاج الدوائر الإلكترونية اللي بتدعم السلوتس كمان. كمان سلوتس الرام دي بتاعة PC133 SDRAM وأكيد السلوتس بتاعتك DDR."
+
+=== ACRONYMS TRANSLITERATED / CHANGED IN EGYPTIAN (5 shown) ===
+  [ID 57743_L1 | match=TC]
+    FR: El l2a2 da kan men tanzem khadma "TC" elly bthtm bel mawade3 di, w 3amlooh 3ashan ydrbo el kena wel khadam men el taw2ef el mokhtlfa 3ala el ta3amol ma3 7alat el 2edman di. Tony George, mdr el khadma fe masr wel shar2 el awsat, kan bytklem 3an ahmeya dwr el ke
+    EG: اللقاء ده كان من تنظيم خدمة "تي سي" اللي بتهتم بالمواضيع دي، وعملوه عشان يدربوا الكهنة والخدام من الطوائف المختلفة على التعامل مع حالات الإدمان دي. طوني جورج، مدير الخدمة في مصر والشرق الأوسط، كان بيتكلم عن أهمية دور الكهنة مش بس في الاستماع لاعترافات المدمنين
+  [ID 327419_L3 | match=NCA]
+    FR: - Thank U Know bywafar nasa7 mn Wekalet el Gameya el 2alameya (NCA) 3ashan tb2a amen 3ala el enternet
+    EG: - ثينكيو نو بيوفر نصايح من وكالة الجريمة الوطنية (إن سي إيه) عشان تبقى آمن على الإنترنت
+  [ID 119212_L1 | match=CNN]
+    FR: (CNN) - Di 7a2e2a 3an el-meksik momken metkonsh 3arefha. Esm el-balad mesh el-meksik, 3al a2al resmian. Ba3d ma estaklet el-meksik 3an Espanya fe 1821, ba2et resmian "el-welayat el-mota7eda el-meksikia".
+    EG: (سي إن إن) - دي حقيقة عن المكسيك يمكن متكنش عارفها. اسم البلد مش المكسيك، على الأقل رسميًا. بعد ما استقلت المكسيك عن إسبانيا في 1821، بقت رسميًا "الولايات المتحدة المكسيكية".
+  [ID 512718_L1 | match=ELAP]
+    FR: Men shohoor 2ala, etkalemt ma3 Mike Merrill, mudeer maqta3a Hillsborough, 3an barnamag el maqta3a le shera2 w 7ameya el aradi el beyya. W2taha, el barnamag, el ma3roof be esem ELAP, kan bey5ales flosoh, 3ala 2argam men en el nakhebeen fe 2008 waf2o be aglebya 
+    EG: من شهور قليلة، اتكلمت مع مايك ميريل، مدير مقاطعة هيلزبره، عن برنامج المقاطعة لشراء وحماية الأراضي البيئية. وقتها، البرنامج، المعروف باسم إيلاب، كان بيخلص فلوسه، على الرغم من إن الناخبين في 2008 وافقوا بأغلبية ساحقة على اقتراض 200 مليون دولار لشراء وحماية أراضي
+  [ID 155479_L6 | match=PVC]
+    FR: 7atta e3ada tadoir montagat el PVC moshkela. e3ada tashkeel montagat el PVC le montagat gededa yeb2a sa3b w ghyr eqtesadi. el PVC betet3'ala3 men el klor men 7'alal 3amaliat kimya2eya, bas e3ada tadoiro mosh sahela. "fe 7odood wadi7a w mo7adoda gedan le e3ada 
+    EG: حتى إعادة تدوير منتجات كلوريد البوليفينيل مشكلة. إعادة تكوين منتجات كلوريد البوليفينيل لمنتجات جديدة يعتبر صعب وغير اقتصادي. كلوريد البوليفينيل بيتصنع من الكلور من خلال عمليات كيميائية، بس إعادة تدويره مش سهلة. "في حدود واضحة ومحدودة جداً لإعادة تدوير [منتجات 

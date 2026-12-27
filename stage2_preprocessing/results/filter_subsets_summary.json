@@ -1,0 +1,35 @@
+{
+  "max_chars": 1024,
+  "train_prepared_input_rows": 4637273,
+  "train_1024": {
+    "rows": 4544195,
+    "kept_pct": 97.99,
+    "dropped_total": 93078,
+    "dropped_both_gt_max": 78821,
+    "dropped_only_fr_gt_max": 13952,
+    "dropped_only_eg_gt_max": 305,
+    "mean_fr_chars": 203.18,
+    "mean_eg_chars": 169.57,
+    "max_fr_chars": 1024,
+    "max_eg_chars": 1024,
+    "rows_with_newline": 3753,
+    "size_gb": 2.403
+  },
+  "train_ablation_500k": {
+    "rows": 500000,
+    "size_mb": 264.54
+  },
+  "train_fast_100k": {
+    "rows": 100000,
+    "size_mb": 52.91
+  },
+  "dev_mini": {
+    "docs": 1000,
+    "non_empty_franco_lines": 10777,
+    "total_fr_chars": 2274191,
+    "total_eg_chars": 1963248,
+    "mean_fr_chars": 2274.19,
+    "mean_eg_chars": 1963.25,
+    "size_mb": 5.89
+  }
+}

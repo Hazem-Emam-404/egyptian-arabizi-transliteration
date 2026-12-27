@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "feature": "F1_Word_32k",
+      "model": "base_transformer_f1_word",
+      "total_params": 30106624,
+      "best_val_loss": 2.60597,
+      "train_sec": 741.5,
+      "cer_corpus_pct": 37.3024,
+      "cer_macro_pct": 34.772,
+      "wer_corpus_pct": 43.162,
+      "wer_macro_pct": 40.6589,
+      "exact_match_accuracy_pct": 0.0,
+      "exact_match_count": 0,
+      "pred_to_ref_char_ratio": 0.9082,
+      "infer_chars_per_sec": 84207.1,
+      "infer_total_sec": 27.007
+    },
+    {
+      "feature": "F2_Char_Cased",
+      "model": "base_transformer_f2_char",
+      "total_params": 5592320,
+      "best_val_loss": 1.00515,
+      "train_sec": 1484.9,
+      "cer_corpus_pct": 11.4486,
+      "cer_macro_pct": 9.3336,
+      "wer_corpus_pct": 23.0929,
+      "wer_macro_pct": 20.808,
+      "exact_match_accuracy_pct": 0.0,
+      "exact_match_count": 0,
+      "pred_to_ref_char_ratio": 0.9595,
+      "infer_chars_per_sec": 12698.1,
+      "infer_total_sec": 179.097
+    },
+    {
+      "feature": "F3_Subword_BPE_16k",
+      "model": "base_transformer_f3_subword",
+      "total_params": 9626624,
+      "best_val_loss": 1.93405,
+      "train_sec": 781.9,
+      "cer_corpus_pct": 11.3178,
+      "cer_macro_pct": 9.2001,
+      "wer_corpus_pct": 22.722,
+      "wer_macro_pct": 20.4557,
+      "exact_match_accuracy_pct": 0.0,
+      "exact_match_count": 0,
+      "pred_to_ref_char_ratio": 0.9569,
+      "infer_chars_per_sec": 66221.7,
+      "infer_total_sec": 34.342
+    },
+    {
+      "feature": "F4_CharNGram_CNN_k1234",
+      "model": "base_transformer_f4_char_ngram",
+      "total_params": 5884416,
+      "best_val_loss": 1.00797,
+      "train_sec": 2441.1,
+      "cer_corpus_pct": 11.4823,
+      "cer_macro_pct": 9.3219,
+      "wer_corpus_pct": 23.0938,
+      "wer_macro_pct": 20.8107,
+      "exact_match_accuracy_pct": 0.0,
+      "exact_match_count": 0,
+      "pred_to_ref_char_ratio": 0.9584,
+      "infer_chars_per_sec": 11988.4,
+      "infer_total_sec": 189.699
+    }
+  ]
+}

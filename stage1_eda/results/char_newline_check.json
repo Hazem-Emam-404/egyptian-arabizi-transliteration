@@ -1,0 +1,1524 @@
+{
+  "docs_scanned": 100000,
+  "elapsed_sec": 83.75,
+  "newline_analysis_multiline_docs": {
+    "multiline_docs": 97295,
+    "both_have_blank_lines": 29354,
+    "both_have_blank_lines_pct": 30.17,
+    "fr_has_blank_eg_single_only": 23512,
+    "fr_has_blank_eg_single_only_pct": 24.17,
+    "fr_single_only_eg_has_blank": 71,
+    "fr_single_only_eg_has_blank_pct": 0.07,
+    "neither_has_blank_lines": 44358,
+    "neither_has_blank_lines_pct": 45.59,
+    "blank_line_char_errors_if_keep_fr_blanks": 184633,
+    "blank_line_char_errors_if_drop_all_blanks": 188150,
+    "cer_impact_keep_fr_blanks_pct": 0.0937,
+    "cer_impact_drop_all_blanks_pct": 0.0955
+  },
+  "whitespace_and_invisibles": {
+    "fr_has_multi_space_pct": 0.34,
+    "eg_has_multi_space_pct": 0.04,
+    "both_have_multi_space_pct": 0.02,
+    "fr_has_tab_pct": 0.001,
+    "eg_has_tab_pct": 0.005,
+    "fr_invisible_docs": {
+      "ZWSP": 1,
+      "ZWJ": 1,
+      "NBSP": 13,
+      "LRM": 5,
+      "RLM": 4,
+      "RLE": 3,
+      "PDF": 3,
+      "LRE": 1
+    },
+    "fr_invisible_occ": {
+      "ZWSP": 1,
+      "ZWJ": 4,
+      "NBSP": 37,
+      "LRM": 23,
+      "RLM": 4,
+      "RLE": 7,
+      "PDF": 7,
+      "LRE": 1
+    },
+    "eg_invisible_docs": {
+      "ZWSP": 11,
+      "NBSP": 20,
+      "RLM": 11,
+      "ZWNJ": 1,
+      "ZWJ": 1,
+      "LRM": 1,
+      "RLE": 1,
+      "PDF": 1,
+      "LRE": 1
+    },
+    "eg_invisible_occ": {
+      "ZWSP": 33,
+      "NBSP": 71,
+      "RLM": 17,
+      "ZWNJ": 7,
+      "ZWJ": 1,
+      "LRM": 8,
+      "RLE": 25,
+      "PDF": 24,
+      "LRE": 1
+    }
+  },
+  "franco_char_coverage": {
+    "total_chars": 230687218,
+    "unique_chars": 2002,
+    "coverage_by_top_n_pct": {
+      "50": 97.71201,
+      "80": 99.38627,
+      "100": 99.82615,
+      "120": 99.95277,
+      "150": 99.98694,
+      "180": 99.99307,
+      "200": 99.99423,
+      "250": 99.99579,
+      "300": 99.99671,
+      "500": 99.99831
+    },
+    "coverage_by_min_freq": {
+      "5": {
+        "vocab_size": 753,
+        "coverage_pct": 99.99909
+      },
+      "10": {
+        "vocab_size": 531,
+        "coverage_pct": 99.99845
+      },
+      "50": {
+        "vocab_size": 257,
+        "coverage_pct": 99.99595
+      },
+      "100": {
+        "vocab_size": 202,
+        "coverage_pct": 99.99432
+      },
+      "500": {
+        "vocab_size": 163,
+        "coverage_pct": 99.991
+      },
+      "1000": {
+        "vocab_size": 150,
+        "coverage_pct": 99.98694
+      },
+      "5000": {
+        "vocab_size": 123,
+        "coverage_pct": 99.95982
+      }
+    },
+    "tail_after_top150_unique_by_script": {
+      "arabic_indic_digit": 3,
+      "arabic_diacritic": 4,
+      "ascii_punct_symbol": 6,
+      "extended_latin": 129,
+      "arabic_letter_or_punct": 114,
+      "unicode_punct_or_symbol": 433,
+      "other_foreign_script": 1152,
+      "control_or_format": 11
+    },
+    "tail_after_top150_occ_by_script": {
+      "arabic_indic_digit": 2585,
+      "arabic_diacritic": 998,
+      "ascii_punct_symbol": 2411,
+      "extended_latin": 4538,
+      "arabic_letter_or_punct": 2810,
+      "unicode_punct_or_symbol": 8352,
+      "other_foreign_script": 8368,
+      "control_or_format": 73
+    },
+    "chars_rank_51_to_160": [
+      {
+        "rank": 51,
+        "char": "د",
+        "code": "U+062F",
+        "count": 189603
+      },
+      {
+        "rank": 52,
+        "char": "ع",
+        "code": "U+0639",
+        "count": 188960
+      },
+      {
+        "rank": 53,
+        "char": "p",
+        "code": "U+0070",
+        "count": 183031
+      },
+      {
+        "rank": 54,
+        "char": "ة",
+        "code": "U+0629",
+        "count": 173923
+      },
+      {
+        "rank": 55,
+        "char": "9",
+        "code": "U+0039",
+        "count": 171593
+      },
+      {
+        "rank": 56,
+        "char": "B",
+        "code": "U+0042",
+        "count": 166035
+      },
+      {
+        "rank": 57,
+        "char": ")",
+        "code": "U+0029",
+        "count": 165423
+      },
+      {
+        "rank": 58,
+        "char": "س",
+        "code": "U+0633",
+        "count": 164097
+      },
+      {
+        "rank": 59,
+        "char": "ك",
+        "code": "U+0643",
+        "count": 162883
+      },
+      {
+        "rank": 60,
+        "char": "(",
+        "code": "U+0028",
+        "count": 161683
+      },
+      {
+        "rank": 61,
+        "char": "ف",
+        "code": "U+0641",
+        "count": 157474
+      },
+      {
+        "rank": 62,
+        "char": "S",
+        "code": "U+0053",
+        "count": 156831
+      },
+      {
+        "rank": 63,
+        "char": "ه",
+        "code": "U+0647",
+        "count": 154076
+      },
+      {
+        "rank": 64,
+        "char": "W",
+        "code": "U+0057",
+        "count": 143250
+      },
+      {
+        "rank": 65,
+        "char": "?",
+        "code": "U+003F",
+        "count": 113804
+      },
+      {
+        "rank": 66,
+        "char": "ق",
+        "code": "U+0642",
+        "count": 111236
+      },
+      {
+        "rank": 67,
+        "char": "D",
+        "code": "U+0044",
+        "count": 105573
+      },
+      {
+        "rank": 68,
+        "char": "L",
+        "code": "U+004C",
+        "count": 105239
+      },
+      {
+        "rank": 69,
+        "char": "T",
+        "code": "U+0054",
+        "count": 103538
+      },
+      {
+        "rank": 70,
+        "char": "ح",
+        "code": "U+062D",
+        "count": 102221
+      },
+      {
+        "rank": 71,
+        "char": "ج",
+        "code": "U+062C",
+        "count": 98896
+      },
+      {
+        "rank": 72,
+        "char": "8",
+        "code": "U+0038",
+        "count": 98697
+      },
+      {
+        "rank": 73,
+        "char": "4",
+        "code": "U+0034",
+        "count": 98152
+      },
+      {
+        "rank": 74,
+        "char": "F",
+        "code": "U+0046",
+        "count": 97629
+      },
+      {
+        "rank": 75,
+        "char": "C",
+        "code": "U+0043",
+        "count": 84695
+      },
+      {
+        "rank": 76,
+        "char": "،",
+        "code": "U+060C",
+        "count": 83938
+      },
+      {
+        "rank": 77,
+        "char": "K",
+        "code": "U+004B",
+        "count": 81616
+      },
+      {
+        "rank": 78,
+        "char": "!",
+        "code": "U+0021",
+        "count": 81511
+      },
+      {
+        "rank": 79,
+        "char": "ش",
+        "code": "U+0634",
+        "count": 78584
+      },
+      {
+        "rank": 80,
+        "char": "H",
+        "code": "U+0048",
+        "count": 78104
+      },
+      {
+        "rank": 81,
+        "char": "R",
+        "code": "U+0052",
+        "count": 74753
+      },
+      {
+        "rank": 82,
+        "char": "v",
+        "code": "U+0076",
+        "count": 73140
+      },
+      {
+        "rank": 83,
+        "char": "Y",
+        "code": "U+0059",
+        "count": 66752
+      },
+      {
+        "rank": 84,
+        "char": "N",
+        "code": "U+004E",
+        "count": 65203
+      },
+      {
+        "rank": 85,
+        "char": "أ",
+        "code": "U+0623",
+        "count": 62939
+      },
+      {
+        "rank": 86,
+        "char": "ط",
+        "code": "U+0637",
+        "count": 61697
+      },
+      {
+        "rank": 87,
+        "char": "P",
+        "code": "U+0050",
+        "count": 60273
+      },
+      {
+        "rank": 88,
+        "char": "G",
+        "code": "U+0047",
+        "count": 59099
+      },
+      {
+        "rank": 89,
+        "char": "ص",
+        "code": "U+0635",
+        "count": 55019
+      },
+      {
+        "rank": 90,
+        "char": "خ",
+        "code": "U+062E",
+        "count": 52331
+      },
+      {
+        "rank": 91,
+        "char": "/",
+        "code": "U+002F",
+        "count": 49698
+      },
+      {
+        "rank": 92,
+        "char": "ز",
+        "code": "U+0632",
+        "count": 47450
+      },
+      {
+        "rank": 93,
+        "char": "|",
+        "code": "U+007C",
+        "count": 40119
+      },
+      {
+        "rank": 94,
+        "char": "I",
+        "code": "U+0049",
+        "count": 39484
+      },
+      {
+        "rank": 95,
+        "char": "O",
+        "code": "U+004F",
+        "count": 38160
+      },
+      {
+        "rank": 96,
+        "char": ";",
+        "code": "U+003B",
+        "count": 36784
+      },
+      {
+        "rank": 97,
+        "char": "ض",
+        "code": "U+0636",
+        "count": 36051
+      },
+      {
+        "rank": 98,
+        "char": "x",
+        "code": "U+0078",
+        "count": 32689
+      },
+      {
+        "rank": 99,
+        "char": "ى",
+        "code": "U+0649",
+        "count": 31824
+      },
+      {
+        "rank": 100,
+        "char": "%",
+        "code": "U+0025",
+        "count": 31298
+      },
+      {
+        "rank": 101,
+        "char": "J",
+        "code": "U+004A",
+        "count": 29133
+      },
+      {
+        "rank": 102,
+        "char": "غ",
+        "code": "U+063A",
+        "count": 25464
+      },
+      {
+        "rank": 103,
+        "char": "ث",
+        "code": "U+062B",
+        "count": 23179
+      },
+      {
+        "rank": 104,
+        "char": "’",
+        "code": "U+2019",
+        "count": 22686
+      },
+      {
+        "rank": 105,
+        "char": "إ",
+        "code": "U+0625",
+        "count": 22054
+      },
+      {
+        "rank": 106,
+        "char": "V",
+        "code": "U+0056",
+        "count": 19161
+      },
+      {
+        "rank": 107,
+        "char": "ئ",
+        "code": "U+0626",
+        "count": 18476
+      },
+      {
+        "rank": 108,
+        "char": "Z",
+        "code": "U+005A",
+        "count": 15406
+      },
+      {
+        "rank": 109,
+        "char": "ء",
+        "code": "U+0621",
+        "count": 13102
+      },
+      {
+        "rank": 110,
+        "char": "ظ",
+        "code": "U+0638",
+        "count": 12076
+      },
+      {
+        "rank": 111,
+        "char": "Q",
+        "code": "U+0051",
+        "count": 11682
+      },
+      {
+        "rank": 112,
+        "char": "U",
+        "code": "U+0055",
+        "count": 11484
+      },
+      {
+        "rank": 113,
+        "char": "ذ",
+        "code": "U+0630",
+        "count": 11395
+      },
+      {
+        "rank": 114,
+        "char": "_",
+        "code": "U+005F",
+        "count": 11283
+      },
+      {
+        "rank": 115,
+        "char": "=",
+        "code": "U+003D",
+        "count": 9389
+      },
+      {
+        "rank": 116,
+        "char": "ً",
+        "code": "U+064B",
+        "count": 9344
+      },
+      {
+        "rank": 117,
+        "char": "َ",
+        "code": "U+064E",
+        "count": 7296
+      },
+      {
+        "rank": 118,
+        "char": "[",
+        "code": "U+005B",
+        "count": 6810
+      },
+      {
+        "rank": 119,
+        "char": "]",
+        "code": "U+005D",
+        "count": 6761
+      },
+      {
+        "rank": 120,
+        "char": "*",
+        "code": "U+002A",
+        "count": 5894
+      },
+      {
+        "rank": 121,
+        "char": "+",
+        "code": "U+002B",
+        "count": 5609
+      },
+      {
+        "rank": 122,
+        "char": "•",
+        "code": "U+2022",
+        "count": 5345
+      },
+      {
+        "rank": 123,
+        "char": "ِ",
+        "code": "U+0650",
+        "count": 5320
+      },
+      {
+        "rank": 124,
+        "char": "X",
+        "code": "U+0058",
+        "count": 4829
+      },
+      {
+        "rank": 125,
+        "char": "ؤ",
+        "code": "U+0624",
+        "count": 4188
+      },
+      {
+        "rank": 126,
+        "char": ">",
+        "code": "U+003E",
+        "count": 4178
+      },
+      {
+        "rank": 127,
+        "char": "آ",
+        "code": "U+0622",
+        "count": 4129
+      },
+      {
+        "rank": 128,
+        "char": "١",
+        "code": "U+0661",
+        "count": 3478
+      },
+      {
+        "rank": 129,
+        "char": "؟",
+        "code": "U+061F",
+        "count": 3366
+      },
+      {
+        "rank": 130,
+        "char": "؛",
+        "code": "U+061B",
+        "count": 3122
+      },
+      {
+        "rank": 131,
+        "char": "ُ",
+        "code": "U+064F",
+        "count": 2948
+      },
+      {
+        "rank": 132,
+        "char": "٠",
+        "code": "U+0660",
+        "count": 2891
+      },
+      {
+        "rank": 133,
+        "char": "#",
+        "code": "U+0023",
+        "count": 2486
+      },
+      {
+        "rank": 134,
+        "char": "&",
+        "code": "U+0026",
+        "count": 2420
+      },
+      {
+        "rank": 135,
+        "char": "ّ",
+        "code": "U+0651",
+        "count": 2354
+      },
+      {
+        "rank": 136,
+        "char": "٢",
+        "code": "U+0662",
+        "count": 2233
+      },
+      {
+        "rank": 137,
+        "char": "@",
+        "code": "U+0040",
+        "count": 2165
+      },
+      {
+        "rank": 138,
+        "char": "ـ",
+        "code": "U+0640",
+        "count": 2123
+      },
+      {
+        "rank": 139,
+        "char": "<",
+        "code": "U+003C",
+        "count": 1751
+      },
+      {
+        "rank": 140,
+        "char": "©",
+        "code": "U+00A9",
+        "count": 1521
+      },
+      {
+        "rank": 141,
+        "char": "ā",
+        "code": "U+0101",
+        "count": 1489
+      },
+      {
+        "rank": 142,
+        "char": "—",
+        "code": "U+2014",
+        "count": 1380
+      },
+      {
+        "rank": 143,
+        "char": "٩",
+        "code": "U+0669",
+        "count": 1312
+      },
+      {
+        "rank": 144,
+        "char": "$",
+        "code": "U+0024",
+        "count": 1236
+      },
+      {
+        "rank": 145,
+        "char": "٥",
+        "code": "U+0665",
+        "count": 1206
+      },
+      {
+        "rank": 146,
+        "char": "–",
+        "code": "U+2013",
+        "count": 1199
+      },
+      {
+        "rank": 147,
+        "char": "”",
+        "code": "U+201D",
+        "count": 1171
+      },
+      {
+        "rank": 148,
+        "char": "“",
+        "code": "U+201C",
+        "count": 1162
+      },
+      {
+        "rank": 149,
+        "char": "٣",
+        "code": "U+0663",
+        "count": 1132
+      },
+      {
+        "rank": 150,
+        "char": "٤",
+        "code": "U+0664",
+        "count": 1086
+      },
+      {
+        "rank": 151,
+        "char": "٨",
+        "code": "U+0668",
+        "count": 985
+      },
+      {
+        "rank": 152,
+        "char": "ْ",
+        "code": "U+0652",
+        "count": 969
+      },
+      {
+        "rank": 153,
+        "char": "^",
+        "code": "U+005E",
+        "count": 942
+      },
+      {
+        "rank": 154,
+        "char": "٦",
+        "code": "U+0666",
+        "count": 838
+      },
+      {
+        "rank": 155,
+        "char": "×",
+        "code": "U+00D7",
+        "count": 785
+      },
+      {
+        "rank": 156,
+        "char": "٧",
+        "code": "U+0667",
+        "count": 762
+      },
+      {
+        "rank": 157,
+        "char": "~",
+        "code": "U+007E",
+        "count": 660
+      },
+      {
+        "rank": 158,
+        "char": "ٱ",
+        "code": "U+0671",
+        "count": 611
+      },
+      {
+        "rank": 159,
+        "char": "é",
+        "code": "U+00E9",
+        "count": 605
+      },
+      {
+        "rank": 160,
+        "char": "·",
+        "code": "U+00B7",
+        "count": 598
+      }
+    ]
+  },
+  "egyptian_char_coverage": {
+    "total_chars": 199580178,
+    "unique_chars": 2242,
+    "coverage_by_top_n_pct": {
+      "50": 98.56663,
+      "80": 99.54313,
+      "100": 99.80031,
+      "120": 99.92348,
+      "150": 99.98417,
+      "180": 99.9922,
+      "200": 99.99336,
+      "250": 99.99511,
+      "300": 99.99614,
+      "500": 99.99793
+    },
+    "coverage_by_min_freq": {
+      "5": {
+        "vocab_size": 748,
+        "coverage_pct": 99.99877
+      },
+      "10": {
+        "vocab_size": 515,
+        "coverage_pct": 99.99801
+      },
+      "50": {
+        "vocab_size": 255,
+        "coverage_pct": 99.99523
+      },
+      "100": {
+        "vocab_size": 194,
+        "coverage_pct": 99.99308
+      },
+      "500": {
+        "vocab_size": 165,
+        "coverage_pct": 99.99035
+      },
+      "1000": {
+        "vocab_size": 152,
+        "coverage_pct": 99.9856
+      },
+      "5000": {
+        "vocab_size": 130,
+        "coverage_pct": 99.95854
+      }
+    },
+    "tail_after_top150_unique_by_script": {
+      "arabic_letter_or_punct": 93,
+      "ascii_punct_symbol": 9,
+      "unicode_punct_or_symbol": 448,
+      "other_foreign_script": 1395,
+      "extended_latin": 127,
+      "arabic_diacritic": 3,
+      "control_or_format": 12,
+      "arabic_indic_digit": 5
+    },
+    "tail_after_top150_occ_by_script": {
+      "arabic_letter_or_punct": 3267,
+      "ascii_punct_symbol": 5597,
+      "unicode_punct_or_symbol": 11196,
+      "other_foreign_script": 9206,
+      "extended_latin": 1865,
+      "arabic_diacritic": 218,
+      "control_or_format": 236,
+      "arabic_indic_digit": 16
+    },
+    "chars_rank_51_to_160": [
+      {
+        "rank": 51,
+        "char": "آ",
+        "code": "U+0622",
+        "count": 110056
+      },
+      {
+        "rank": 52,
+        "char": "5",
+        "code": "U+0035",
+        "count": 109027
+      },
+      {
+        "rank": 53,
+        "char": "3",
+        "code": "U+0033",
+        "count": 106797
+      },
+      {
+        "rank": 54,
+        "char": "9",
+        "code": "U+0039",
+        "count": 105993
+      },
+      {
+        "rank": 55,
+        "char": "4",
+        "code": "U+0034",
+        "count": 88778
+      },
+      {
+        "rank": 56,
+        "char": "a",
+        "code": "U+0061",
+        "count": 88012
+      },
+      {
+        "rank": 57,
+        "char": "8",
+        "code": "U+0038",
+        "count": 86050
+      },
+      {
+        "rank": 58,
+        "char": "t",
+        "code": "U+0074",
+        "count": 84352
+      },
+      {
+        "rank": 59,
+        "char": "!",
+        "code": "U+0021",
+        "count": 82313
+      },
+      {
+        "rank": 60,
+        "char": "o",
+        "code": "U+006F",
+        "count": 81822
+      },
+      {
+        "rank": 61,
+        "char": "i",
+        "code": "U+0069",
+        "count": 79479
+      },
+      {
+        "rank": 62,
+        "char": "6",
+        "code": "U+0036",
+        "count": 77307
+      },
+      {
+        "rank": 63,
+        "char": "r",
+        "code": "U+0072",
+        "count": 71924
+      },
+      {
+        "rank": 64,
+        "char": "n",
+        "code": "U+006E",
+        "count": 70625
+      },
+      {
+        "rank": 65,
+        "char": "7",
+        "code": "U+0037",
+        "count": 70539
+      },
+      {
+        "rank": 66,
+        "char": "s",
+        "code": "U+0073",
+        "count": 67361
+      },
+      {
+        "rank": 67,
+        "char": "/",
+        "code": "U+002F",
+        "count": 53908
+      },
+      {
+        "rank": 68,
+        "char": "l",
+        "code": "U+006C",
+        "count": 51366
+      },
+      {
+        "rank": 69,
+        "char": "c",
+        "code": "U+0063",
+        "count": 46708
+      },
+      {
+        "rank": 70,
+        "char": "|",
+        "code": "U+007C",
+        "count": 43587
+      },
+      {
+        "rank": 71,
+        "char": "S",
+        "code": "U+0053",
+        "count": 43140
+      },
+      {
+        "rank": 72,
+        "char": "A",
+        "code": "U+0041",
+        "count": 40913
+      },
+      {
+        "rank": 73,
+        "char": "؛",
+        "code": "U+061B",
+        "count": 40622
+      },
+      {
+        "rank": 74,
+        "char": "ّ",
+        "code": "U+0651",
+        "count": 38057
+      },
+      {
+        "rank": 75,
+        "char": "C",
+        "code": "U+0043",
+        "count": 37566
+      },
+      {
+        "rank": 76,
+        "char": "m",
+        "code": "U+006D",
+        "count": 36208
+      },
+      {
+        "rank": 77,
+        "char": "d",
+        "code": "U+0064",
+        "count": 35044
+      },
+      {
+        "rank": 78,
+        "char": "ـ",
+        "code": "U+0640",
+        "count": 34223
+      },
+      {
+        "rank": 79,
+        "char": "p",
+        "code": "U+0070",
+        "count": 33735
+      },
+      {
+        "rank": 80,
+        "char": "h",
+        "code": "U+0068",
+        "count": 33399
+      },
+      {
+        "rank": 81,
+        "char": "u",
+        "code": "U+0075",
+        "count": 32670
+      },
+      {
+        "rank": 82,
+        "char": "١",
+        "code": "U+0661",
+        "count": 31565
+      },
+      {
+        "rank": 83,
+        "char": "P",
+        "code": "U+0050",
+        "count": 31361
+      },
+      {
+        "rank": 84,
+        "char": "ُ",
+        "code": "U+064F",
+        "count": 30793
+      },
+      {
+        "rank": 85,
+        "char": "٠",
+        "code": "U+0660",
+        "count": 30666
+      },
+      {
+        "rank": 86,
+        "char": "%",
+        "code": "U+0025",
+        "count": 28807
+      },
+      {
+        "rank": 87,
+        "char": "g",
+        "code": "U+0067",
+        "count": 26486
+      },
+      {
+        "rank": 88,
+        "char": "E",
+        "code": "U+0045",
+        "count": 26238
+      },
+      {
+        "rank": 89,
+        "char": "D",
+        "code": "U+0044",
+        "count": 25909
+      },
+      {
+        "rank": 90,
+        "char": "w",
+        "code": "U+0077",
+        "count": 25874
+      },
+      {
+        "rank": 91,
+        "char": "I",
+        "code": "U+0049",
+        "count": 25702
+      },
+      {
+        "rank": 92,
+        "char": "٢",
+        "code": "U+0662",
+        "count": 25397
+      },
+      {
+        "rank": 93,
+        "char": ",",
+        "code": "U+002C",
+        "count": 25231
+      },
+      {
+        "rank": 94,
+        "char": "T",
+        "code": "U+0054",
+        "count": 24422
+      },
+      {
+        "rank": 95,
+        "char": "M",
+        "code": "U+004D",
+        "count": 23223
+      },
+      {
+        "rank": 96,
+        "char": "R",
+        "code": "U+0052",
+        "count": 22078
+      },
+      {
+        "rank": 97,
+        "char": "N",
+        "code": "U+004E",
+        "count": 20400
+      },
+      {
+        "rank": 98,
+        "char": "َ",
+        "code": "U+064E",
+        "count": 19530
+      },
+      {
+        "rank": 99,
+        "char": "L",
+        "code": "U+004C",
+        "count": 19096
+      },
+      {
+        "rank": 100,
+        "char": "y",
+        "code": "U+0079",
+        "count": 17817
+      },
+      {
+        "rank": 101,
+        "char": "B",
+        "code": "U+0042",
+        "count": 16825
+      },
+      {
+        "rank": 102,
+        "char": "b",
+        "code": "U+0062",
+        "count": 16213
+      },
+      {
+        "rank": 103,
+        "char": "f",
+        "code": "U+0066",
+        "count": 15670
+      },
+      {
+        "rank": 104,
+        "char": "O",
+        "code": "U+004F",
+        "count": 15595
+      },
+      {
+        "rank": 105,
+        "char": "H",
+        "code": "U+0048",
+        "count": 15052
+      },
+      {
+        "rank": 106,
+        "char": "F",
+        "code": "U+0046",
+        "count": 14320
+      },
+      {
+        "rank": 107,
+        "char": "ِ",
+        "code": "U+0650",
+        "count": 13638
+      },
+      {
+        "rank": 108,
+        "char": "G",
+        "code": "U+0047",
+        "count": 12784
+      },
+      {
+        "rank": 109,
+        "char": "٥",
+        "code": "U+0665",
+        "count": 12779
+      },
+      {
+        "rank": 110,
+        "char": "v",
+        "code": "U+0076",
+        "count": 12619
+      },
+      {
+        "rank": 111,
+        "char": "_",
+        "code": "U+005F",
+        "count": 12346
+      },
+      {
+        "rank": 112,
+        "char": "٣",
+        "code": "U+0663",
+        "count": 11338
+      },
+      {
+        "rank": 113,
+        "char": "٩",
+        "code": "U+0669",
+        "count": 10700
+      },
+      {
+        "rank": 114,
+        "char": "k",
+        "code": "U+006B",
+        "count": 10279
+      },
+      {
+        "rank": 115,
+        "char": "٤",
+        "code": "U+0664",
+        "count": 10262
+      },
+      {
+        "rank": 116,
+        "char": "x",
+        "code": "U+0078",
+        "count": 9674
+      },
+      {
+        "rank": 117,
+        "char": "=",
+        "code": "U+003D",
+        "count": 9666
+      },
+      {
+        "rank": 118,
+        "char": "٦",
+        "code": "U+0666",
+        "count": 8911
+      },
+      {
+        "rank": 119,
+        "char": "٨",
+        "code": "U+0668",
+        "count": 8736
+      },
+      {
+        "rank": 120,
+        "char": "'",
+        "code": "U+0027",
+        "count": 8416
+      },
+      {
+        "rank": 121,
+        "char": "V",
+        "code": "U+0056",
+        "count": 8353
+      },
+      {
+        "rank": 122,
+        "char": "U",
+        "code": "U+0055",
+        "count": 8122
+      },
+      {
+        "rank": 123,
+        "char": "W",
+        "code": "U+0057",
+        "count": 7979
+      },
+      {
+        "rank": 124,
+        "char": "٧",
+        "code": "U+0667",
+        "count": 7891
+      },
+      {
+        "rank": 125,
+        "char": "[",
+        "code": "U+005B",
+        "count": 7665
+      },
+      {
+        "rank": 126,
+        "char": "]",
+        "code": "U+005D",
+        "count": 7590
+      },
+      {
+        "rank": 127,
+        "char": "*",
+        "code": "U+002A",
+        "count": 5763
+      },
+      {
+        "rank": 128,
+        "char": "ْ",
+        "code": "U+0652",
+        "count": 5741
+      },
+      {
+        "rank": 129,
+        "char": "•",
+        "code": "U+2022",
+        "count": 5622
+      },
+      {
+        "rank": 130,
+        "char": "+",
+        "code": "U+002B",
+        "count": 5259
+      },
+      {
+        "rank": 131,
+        "char": "K",
+        "code": "U+004B",
+        "count": 4652
+      },
+      {
+        "rank": 132,
+        "char": ">",
+        "code": "U+003E",
+        "count": 4471
+      },
+      {
+        "rank": 133,
+        "char": "J",
+        "code": "U+004A",
+        "count": 3869
+      },
+      {
+        "rank": 134,
+        "char": "٪",
+        "code": "U+066A",
+        "count": 3715
+      },
+      {
+        "rank": 135,
+        "char": "X",
+        "code": "U+0058",
+        "count": 3535
+      },
+      {
+        "rank": 136,
+        "char": "z",
+        "code": "U+007A",
+        "count": 2771
+      },
+      {
+        "rank": 137,
+        "char": "Q",
+        "code": "U+0051",
+        "count": 2698
+      },
+      {
+        "rank": 138,
+        "char": "Y",
+        "code": "U+0059",
+        "count": 2609
+      },
+      {
+        "rank": 139,
+        "char": "j",
+        "code": "U+006A",
+        "count": 2574
+      },
+      {
+        "rank": 140,
+        "char": "@",
+        "code": "U+0040",
+        "count": 2523
+      },
+      {
+        "rank": 141,
+        "char": "#",
+        "code": "U+0023",
+        "count": 2363
+      },
+      {
+        "rank": 142,
+        "char": "—",
+        "code": "U+2014",
+        "count": 1935
+      },
+      {
+        "rank": 143,
+        "char": "<",
+        "code": "U+003C",
+        "count": 1919
+      },
+      {
+        "rank": 144,
+        "char": ";",
+        "code": "U+003B",
+        "count": 1753
+      },
+      {
+        "rank": 145,
+        "char": "–",
+        "code": "U+2013",
+        "count": 1753
+      },
+      {
+        "rank": 146,
+        "char": "©",
+        "code": "U+00A9",
+        "count": 1707
+      },
+      {
+        "rank": 147,
+        "char": "Z",
+        "code": "U+005A",
+        "count": 1626
+      },
+      {
+        "rank": 148,
+        "char": "q",
+        "code": "U+0071",
+        "count": 1617
+      },
+      {
+        "rank": 149,
+        "char": "ٍ",
+        "code": "U+064D",
+        "count": 1552
+      },
+      {
+        "rank": 150,
+        "char": "×",
+        "code": "U+00D7",
+        "count": 1500
+      },
+      {
+        "rank": 151,
+        "char": "ڤ",
+        "code": "U+06A4",
+        "count": 1496
+      },
+      {
+        "rank": 152,
+        "char": "&",
+        "code": "U+0026",
+        "count": 1373
+      },
+      {
+        "rank": 153,
+        "char": "$",
+        "code": "U+0024",
+        "count": 972
+      },
+      {
+        "rank": 154,
+        "char": "?",
+        "code": "U+003F",
+        "count": 896
+      },
+      {
+        "rank": 155,
+        "char": "”",
+        "code": "U+201D",
+        "count": 885
+      },
+      {
+        "rank": 156,
+        "char": "^",
+        "code": "U+005E",
+        "count": 809
+      },
+      {
+        "rank": 157,
+        "char": "»",
+        "code": "U+00BB",
+        "count": 764
+      },
+      {
+        "rank": 158,
+        "char": "“",
+        "code": "U+201C",
+        "count": 763
+      },
+      {
+        "rank": 159,
+        "char": "چ",
+        "code": "U+0686",
+        "count": 757
+      },
+      {
+        "rank": 160,
+        "char": "~",
+        "code": "U+007E",
+        "count": 732
+      }
+    ]
+  }
+}

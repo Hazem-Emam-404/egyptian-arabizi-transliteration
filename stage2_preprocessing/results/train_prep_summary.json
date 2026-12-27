@@ -1,0 +1,291 @@
+{
+  "config": {
+    "ratio_min": 0.5,
+    "ratio_max": 1.35,
+    "seed": 42,
+    "source_file": "splits/train.csv",
+    "output_file": "splits/train_prepared.csv",
+    "dev_untouched": true
+  },
+  "document_level_counts": {
+    "input_train_docs": 532059,
+    "dropped_ratio_low": 242,
+    "dropped_ratio_high": 2079,
+    "dropped_total": 2321,
+    "dropped_pct": 0.44,
+    "kept_docs_total": 529738,
+    "kept_docs_pct": 99.56
+  },
+  "splitting_breakdown_of_kept_docs": {
+    "single_line_docs": 14225,
+    "single_line_docs_pct": 2.69,
+    "multiline_diff_count_unsplit_docs": 59280,
+    "multiline_diff_count_unsplit_pct": 11.19,
+    "multiline_same_count_split_docs": 447875,
+    "multiline_same_count_split_pct": 84.55,
+    "multiline_same_count_failed_ratio_unsplit_docs": 8358,
+    "multiline_same_count_failed_ratio_unsplit_pct": 1.58,
+    "failed_ratio_only_short_lines_lt20": 1681,
+    "failed_ratio_only_short_lines_pct_of_failed": 20.11
+  },
+  "final_examples_breakdown": {
+    "total_examples": 4637273,
+    "from_split_lines": 4555410,
+    "from_split_lines_pct": 98.23,
+    "from_single_line_docs": 14225,
+    "from_unsplit_diff_count_docs": 59280,
+    "from_unsplit_failed_ratio_docs": 8358,
+    "total_unsplit_examples": 81863,
+    "avg_lines_per_split_doc": 10.17,
+    "output_size_gb": 3.214
+  },
+  "length_distributions": {
+    "before_franco_chars": {
+      "count": 532059,
+      "min": 4,
+      "p25": 1394.0,
+      "p50": 1989,
+      "p75": 3106.0,
+      "p90": 4327.0,
+      "p95": 4654.0,
+      "p99": 5009.0,
+      "max": 6805,
+      "mean": 2306.46
+    },
+    "before_egyptian_chars": {
+      "count": 532059,
+      "min": 4,
+      "p25": 1167.0,
+      "p50": 1659,
+      "p75": 2594.0,
+      "p90": 3798.0,
+      "p95": 4477.0,
+      "p99": 5285.0,
+      "max": 6721,
+      "mean": 1996.65
+    },
+    "after_all_franco_chars": {
+      "count": 4637273,
+      "min": 1,
+      "p25": 69,
+      "p50": 175,
+      "p75": 297,
+      "p90": 449.0,
+      "p95": 605.0,
+      "p99": 3877.0,
+      "max": 6683,
+      "mean": 262.85
+    },
+    "after_all_egyptian_chars": {
+      "count": 4637273,
+      "min": 1,
+      "p25": 58,
+      "p50": 146,
+      "p75": 247,
+      "p90": 374.0,
+      "p95": 504.0,
+      "p99": 3450.0,
+      "max": 6493,
+      "mean": 226.87
+    },
+    "after_all_franco_words": {
+      "count": 4637273,
+      "min": 1,
+      "p25": 11,
+      "p50": 28,
+      "p75": 48,
+      "p90": 72.0,
+      "p95": 97.0,
+      "p99": 557.0,
+      "max": 1091,
+      "mean": 42.12
+    },
+    "after_all_egyptian_words": {
+      "count": 4637273,
+      "min": 1,
+      "p25": 10,
+      "p50": 25,
+      "p75": 43,
+      "p90": 64.0,
+      "p95": 85.0,
+      "p99": 571.0,
+      "max": 1078,
+      "mean": 38.83
+    },
+    "after_split_lines_only_franco_chars": {
+      "count": 4555410,
+      "min": 1,
+      "p25": 68.0,
+      "p50": 170.0,
+      "p75": 289.0,
+      "p90": 422.0,
+      "p95": 536.0,
+      "p99": 855.0,
+      "max": 5165,
+      "mean": 208.07
+    },
+    "after_unsplit_only_franco_chars": {
+      "count": 81863,
+      "min": 4,
+      "p25": 1640.0,
+      "p50": 4205,
+      "p75": 4648.0,
+      "p90": 4890.0,
+      "p95": 5005.0,
+      "p99": 5196.0,
+      "max": 6683,
+      "mean": 3311.58
+    }
+  },
+  "char_length_cap_coverage_pct": {
+    "all_final_examples": {
+      "128": 40.14,
+      "256": 67.58,
+      "512": 92.67,
+      "1024": 98.0,
+      "2048": 98.73
+    },
+    "split_lines_only": {
+      "128": 40.84,
+      "256": 68.77,
+      "512": 94.25,
+      "1024": 99.49,
+      "2048": 99.97
+    }
+  },
+  "samples": {
+    "dropped_outliers": [
+      {
+        "ID": "483706",
+        "reason": "high_ratio=2.708",
+        "fr_len": 1210,
+        "eg_len": 3277,
+        "fr_preview": "21 yoolyoo 2017, meshal 3ala fagra khtamyia lmoqarna wtnqad howa moqarna bain al7aya fel madina w al",
+        "eg_preview": "مثال على فقرة ختامية لمقارنة وتناقض\nازاي تكتب خاتمة لمقالة مقارنة وتباين\n21 يوليه 2017، مثال على موض"
+      },
+      {
+        "ID": "98264",
+        "reason": "high_ratio=1.564",
+        "fr_len": 1367,
+        "eg_len": 2138,
+        "fr_preview": "1. fe el awda el 7amra, fe 7aga 3'areeba sa7? el 7eeta el 7amra w el 7'eet el 7amra el gawaha, w fe ",
+        "eg_preview": "في مقال \"خيمة التوبة في وسط البحر الأحمر\"، بتقترح ألكساندرا كيجان إن الأوضة الحمرا في بداية رواية جي"
+      },
+      {
+        "ID": "895",
+        "reason": "high_ratio=2.191",
+        "fr_len": 465,
+        "eg_len": 1019,
+        "fr_preview": "1. ya3ny ana kont fe el-masra7 elly 3ala el-cornish, we shoft masra7ya gameela gedan esma \"el-malek ",
+        "eg_preview": "في الدرس الأول \"محادثة خاصة\"، راح الراجل والست للمسرح.\nفي أنواع كتير من المسرحيات اللي ممكن تشوفها ف"
+      },
+      {
+        "ID": "118184",
+        "reason": "low_ratio=0.354",
+        "fr_len": 1927,
+        "eg_len": 682,
+        "fr_preview": "1- 7asb ra2y el5abeer, elwelad betet3'alem men 5ilal elmosharekah fee el3amal enohom ye3'arbo w yeks",
+        "eg_preview": "بيقول تقرير جديد إن الولاد بياخدوا مصروف أكتر من البنات! إزاي ده حصل؟\nاتفرج على الفيديو عن فجوة المص"
+      },
+      {
+        "ID": "500713",
+        "reason": "high_ratio=1.831",
+        "fr_len": 1005,
+        "eg_len": 1840,
+        "fr_preview": "1) El mawke3 kan gamel gedan ma3a keteer men tawaleel el nazha, el akshak el sagheera, mal3ab, w sha",
+        "eg_preview": "الموقع: إنفرنيس، فلوريدا\nالموقع الإلكتروني: حديقة ولاية فلوريدا\nالوصف العام: في أبريل 1836، خلال الح"
+      },
+      {
+        "ID": "307539",
+        "reason": "high_ratio=2.356",
+        "fr_len": 2205,
+        "eg_len": 5194,
+        "fr_preview": "الصفحات الإجمالية: 3\nالكلمات: 977\nالمراجع: 3\nنمط الاقتباس: APA\nنوع الوثيقة: مقال\nالموضوع: تحليل لوحة",
+        "eg_preview": "الصفحات الإجمالية: 3\nالكلمات: 977\nالمراجع: 3\nنمط الاقتباس: APA\nنوع الوثيقة: مقال\nتعليمات المقال:\nموا"
+      },
+      {
+        "ID": "131416",
+        "reason": "high_ratio=1.526",
+        "fr_len": 449,
+        "eg_len": 685,
+        "fr_preview": "1. eh howa el-sepsis?\nzy ma ehna 3arfeen, el-sepsis dah no3 men estegaba el-gazaz el-mana3y lal3adwa",
+        "eg_preview": "السيبسيس ده مصطلح عام بيستخدم عشان يوصف استجابة الجهاز المناعي للعدوى. يعني عدوى فيروسية أو فطرية أو"
+      },
+      {
+        "ID": "490866",
+        "reason": "high_ratio=1.809",
+        "fr_len": 362,
+        "eg_len": 655,
+        "fr_preview": "a) leh e7saya2eya tee lel azewag el motshabehah kant munasba?\nb) shar7 le shakhs may3rafsh 7aga 3an ",
+        "eg_preview": "سؤال الاجابة الحرة\nفي دراسة عن فاعلية برامج انقاص الوزن، 47 شخص من اللى وزنهم زايد 20% على الاقل اشت"
+      }
+    ],
+    "failed_per_line_ratio": [
+      {
+        "ID": "91669",
+        "total_lines": 12,
+        "num_bad_lines": 1,
+        "first_bad_line_idx": 2,
+        "line_ratio": 1.744,
+        "fr_line": "| توقيت جرينتش: | 12:00 GMT = 13:00 BST",
+        "eg_line": "| توقيت جرينتش: | 12:00 بتوقيت جرينتش = 13:00 بتوقيت بريطانيا الصيفي"
+      },
+      {
+        "ID": "202233",
+        "total_lines": 22,
+        "num_bad_lines": 1,
+        "first_bad_line_idx": 19,
+        "line_ratio": 1.455,
+        "fr_line": "20.07.2017 | Taknology",
+        "eg_line": "20.07.2017 | تكنولوجيا المعلومات"
+      },
+      {
+        "ID": "260517",
+        "total_lines": 13,
+        "num_bad_lines": 1,
+        "first_bad_line_idx": 0,
+        "line_ratio": 0.39,
+        "fr_line": "kayfa yomken eny a2ool \"kasf\" bel 3arabi?",
+        "eg_line": "كلمة سكرابل: كشف"
+      },
+      {
+        "ID": "16657",
+        "total_lines": 11,
+        "num_bad_lines": 1,
+        "first_bad_line_idx": 0,
+        "line_ratio": 2.0,
+        "fr_line": "1300 85 85 84",
+        "eg_line": "خط المعلومات 1300 85 85 84"
+      },
+      {
+        "ID": "33720",
+        "total_lines": 24,
+        "num_bad_lines": 1,
+        "first_bad_line_idx": 0,
+        "line_ratio": 1.386,
+        "fr_line": "El-Rkmja hya na6at mayy 3'eer 3ady, bas 3'er estekhlaas adwat 3a'ema zay aw7 el-tazhl2 aw aw7 el-rkm",
+        "eg_line": "الركمجة هي نشاط مائي بيمارسه البشر من قرون. وبتعتمد على ركوب الموجة من غير استخدام أدوات عائمة زي أل"
+      }
+    ],
+    "split_docs": [
+      {
+        "ID": "208745",
+        "num_lines": 16,
+        "first_line_fr": "Elnaharda el khamees 5 April, John Waterman 7akeh 2aseta ghariba 3an nahr Colorado elly beygeff abl ",
+        "first_line_eg": "النهارده الخميس ٥ أبريل، جون واتيرمان حكى قصة غريبة عن نهر كولورادو اللى بيجف قبل ما يوصل للبحر. وده"
+      },
+      {
+        "ID": "472923",
+        "num_lines": 3,
+        "first_line_fr": "shayly elsa3a elly bet2ys 3dd el5tawat de. elryada lw7dha msh ht5ssak, m2al tany fe elwashn6on post ",
+        "first_line_eg": "شيلي الساعة اللي بتقيس عدد الخطوات دي. الرياضة لوحدها مش هتخسسك، مقال تاني في الواشنطن بوست بيقول ال"
+      },
+      {
+        "ID": "401047",
+        "num_lines": 13,
+        "first_line_fr": "Elsal7'fa 2alet eltag elahmar (Batagur Kachuga) heya wa7da men 25 no3' madregeen fel taqreer elgdeed",
+        "first_line_eg": "السلحفاة ذات التاج الأحمر (باتاجور كاشوجا) هي واحدة من 25 نوع مدرجين في التقرير الجديد. النوع ده محد"
+      }
+    ]
+  }
+}
