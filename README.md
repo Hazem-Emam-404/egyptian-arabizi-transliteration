@@ -4,6 +4,7 @@
 
 **From-scratch neural sequence-to-sequence pipeline trained on 542,947 documents — zero external data, zero pretrained weights.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_it_Now-2563EB?style=for-the-badge&logo=streamlit&logoColor=white)](https://egyptian-arabizi-transliteration-gn56bixdbq8xfusvbpabxc.streamlit.app/)
 [![Final Competition CER](https://img.shields.io/badge/Final_Competition_CER-0.02194_(2.19%25)-2E7D5B?style=for-the-badge)](./assets/cer_progression.png)
 [![Hugging Face Weights](https://img.shields.io/badge/Hugging_Face-Model_Weights-D97706?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/HazemEmam404/egyptian-arabizi-transliteration)
 [![PyTorch](https://img.shields.io/badge/PyTorch-From_Scratch-1F3A5F?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -22,6 +23,8 @@ This project builds an **Egyptian Arabizi (Franco-Arabic) to Egyptian Arabic tra
 ---
 
 ## ⚡ Demo Showcase
+
+**[Try the Live Interactive Demo &rarr;](https://egyptian-arabizi-transliteration-gn56bixdbq8xfusvbpabxc.streamlit.app/)**
 
 <div align="center">
   <img src="assets/demo_animation.gif" alt="Animated Egyptian Arabizi to Egyptian Arabic Demo" width="100%"/>
