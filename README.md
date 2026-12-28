@@ -12,9 +12,11 @@
 
 ---
 
-Egyptian speakers often write online in **Arabizi (Franco-Arabic)**, mixing Latin letters, numbers for Arabic sounds (`2, 3, 5, 6, 7, 9`), inconsistent spelling (`7abibi / 7abiby / habibi`), and English words.
+This project builds an **Egyptian Arabizi (Franco-Arabic) to Egyptian Arabic transliteration system**. Because Egyptian speakers often type online using Latin letters, sound numerals (`2, 3, 5, 6, 7, 9`), inconsistent spellings (`7abibi / 7abiby / habibi`), and mixed English words, the system converts raw Arabizi text—from short chat messages to long multi-line documents—into clean **Egyptian Arabic script** while keeping the original colloquial dialect, punctuation, and English acronyms intact (rather than translating into Modern Standard Arabic).
 
-This project was built for an NLP competition under strict rules: **train everything from scratch using only the competition dataset (`542,947` paired documents), with zero external data and zero pretrained models.** Through systematic experiments, I built a 3-model bidirectional ensemble reaching a **final competition CER of `0.02194` (2.194%)**.
+**How it works:** Input text is cleaned without dropping Arabizi cues, split safely at sentence/word boundaries, tokenized with a custom **16k Subword SentencePiece BPE** model (`0%` OOV), and decoded by a **2-stage bidirectional ensemble**. First, a **Macaron Conformer** and a **Deep Pre-LN Transformer** jointly generate top candidate beams Left-to-Right; then a **Right-to-Left Conformer** rescores those beams in parallel so right-side context fixes early decoding mistakes.
+
+**How it was trained:** Developed for a competitive NLP benchmark under strict from-scratch rules (**`542,947` paired documents, zero external data, zero pretrained weights**). Each model was trained in stages—starting from full-scale line-split training (`4.54M` pairs), followed by flattened single-line document fine-tuning with EMA and low label smoothing, plus differential-LR training for the R2L reranker—reaching a **final competition CER of `0.02194` (2.194%)**.
 
 ---
 
